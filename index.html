@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amal Alzahrani | Technology, Projects & Digital Solutions</title>
+    <meta name="description"
+        content="Portfolio of Amal Alzahrani - Technology, Project Management, Digital Solutions, Mobile App Development, UI/UX Design, and Data Preparation.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&family=Fira+Code:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Background Canvas & Grid Elements -->
+    <div class="tech-bg">
+        <canvas id="particles-js"></canvas>
+        <div class="grid-overlay"></div>
+        <div class="floating-code">
+            <span style="top: 10%; left: 5%;">&lt;/&gt;</span>
+            <span style="top: 20%; right: 10%;">{ PM }</span>
+            <span style="bottom: 15%; left: 15%;">Agile</span>
+            <span style="bottom: 30%; right: 20%;">Flutter</span>
+            <span style="top: 50%; left: 50%; opacity: 0.03;">pandas</span>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-left">
+                <a href="#" class="logo">&lt;Amal.Tech /&gt;</a>
+                <button id="lang-btn" class="lang-btn" aria-label="Toggle Language">
+                    <i class="fas fa-globe"></i>
+                    <span id="lang-text">AR | EN</span>
+                </button>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about" data-i18n="nav_about">About</a></li>
+                <li><a href="#journey" data-i18n="nav_journey">Career Journey</a></li>
+                <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+                <li><a href="#community" data-i18n="nav_community">Community</a></li>
+                <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+                <li><a href="#achievements" data-i18n="nav_achievements">Achievements</a></li>
+                <li><a href="#contact" class="btn-glow" data-i18n="nav_contact">Contact Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-content">
+                <div class="hero-text fade-in-up">
+                    <p class="greeting" data-i18n="hero_greeting">Hello, I am</p>
+                    <h1 class="glow-text" data-i18n="hero_name">Amal Alzahrani</h1>
+                    <h2 class="hero-title-main" data-i18n="hero_title">Technology, Projects & Digital Solutions</h2>
+                    
+                    <div class="typing-container">
+                        <span id="typing-text"></span><span class="cursor">|</span>
+                    </div>
+
+                    <p class="hero-desc" data-i18n="hero_desc">
+                        I transform ideas into digital products through project management, technology, design, and innovative solutions.
+                    </p>
+
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn-primary">
+                            <i class="fas fa-layer-group"></i> <span data-i18n="hero_btn_projects">View Portfolio</span>
+                        </a>
+                        <a href="assets/Amal _CV.pdf" download class="btn-secondary">
+                            <i class="fas fa-file-download"></i> <span data-i18n="hero_btn_cv">Download CV</span>
+                        </a>
+                        <a href="#contact" class="btn-outline">
+                            <i class="fas fa-envelope"></i> <span data-i18n="hero_btn_contact">Contact Me</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="hash">#</span> <span data-i18n="section_about">About_Me</span></h2>
+                <div class="about-card glass-panel fade-in-up">
+                    <div class="about-icon">
+                        <div class="icon-circle">
+                            <i class="fas fa-diagram-project"></i>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <span class="about-badge" data-i18n="about_badge">Multidisciplinary Specialist</span>
+                        <h3 data-i18n="about_title">Bridging Technology, Project Management & Design Solutions</h3>
+                        <p data-i18n="about_desc_1">
+                            Graduated with a Computer Science (Programming) Diploma in 2024 with a GPA of 3.63 / 4, and currently expanding my leadership capabilities through a Project Management Diploma.
+                        </p>
+                        <p data-i18n="about_desc_2">
+                            Active Hash Club Member, Hash Plus Ambassador, and contributor to the Content Creation & Design Committee. Passionate about mobile app engineering, data preparation, digital design, and community engagement.
+                        </p>
+                        <p data-i18n="about_desc_3">
+                            My goal is to integrate technical development with structured project management to deliver authentic, high-impact digital solutions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career & Learning Journey Section (Timeline) -->
+        <section id="journey" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="hash">#</span> <span data-i18n="section_journey">Career_&_Learning_Journey</span></h2>
+                <p class="section-subtitle" data-i18n="journey_subtitle">An authentic roadmap reflecting real education, continuous skill development, and community roles.</p>
+
+                <div class="timeline-container fade-in-up">
+                    
+                    <!-- 1. Computer Science Diploma -->
+                    <div class="timeline-node">
+                        <div class="timeline-marker"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="timeline-box glass-panel">
+                            <span class="timeline-tag" data-i18n="j_1_tag">Graduated 2024</span>
+                            <h3 data-i18n="j_1_title">Computer Science Diploma</h3>
+                            <p class="card-subtitle" data-i18n="j_1_sub">Technical & Vocational Education</p>
+                            <p data-i18n="j_1_desc">Achieved GPA 3.63 / 4. Built a solid foundation in computer programming, software logic, algorithms, and database fundamentals.</p>
+                        </div>
+                    </div>
+
+                    <!-- 2. Specialized Training & Skill Development -->
+                    <div class="timeline-node">
+                        <div class="timeline-marker"><i class="fas fa-laptop-code"></i></div>
+                        <div class="timeline-box glass-panel">
+                            <span class="timeline-tag" data-i18n="j_2_tag">Ongoing</span>
+                            <h3 data-i18n="j_2_title">Specialized Training & Skill Development</h3>
+                            <p class="card-subtitle" data-i18n="j_2_sub">Continuous Learning</p>
+                            <p data-i18n="j_2_desc">Continuous technical growth through hands-on workshops, self-learning activities, practical projects, and technology events.</p>
+                        </div>
+                    </div>
+
+                    <!-- 3. Project Management Diploma -->
+                    <div class="timeline-node">
+                        <div class="timeline-marker"><i class="fas fa-tasks"></i></div>
+                        <div class="timeline-box glass-panel">
+                            <span class="timeline-tag" data-i18n="j_3_tag">Currently Studying</span>
+                            <h3 data-i18n="j_3_title">Project Management Diploma</h3>
+                            <p class="card-subtitle" data-i18n="j_3_sub">Higher Studies</p>
+                            <p data-i18n="j_3_desc">Specializing in project planning, scheduling, scope management, and structured digital product delivery.</p>
+                        </div>
+                    </div>
+
+                    <!-- 4. Hash Club Member -->
+                    <div class="timeline-node">
+                        <div class="timeline-marker"><i class="fas fa-users"></i></div>
+                        <div class="timeline-box glass-panel">
+                            <span class="timeline-tag" data-i18n="j_4_tag">Active Member</span>
+                            <h3 data-i18n="j_4_title">Hash Club Member</h3>
+                            <p class="card-subtitle" data-i18n="j_4_sub">Community Engagement</p>
+                            <p data-i18n="j_4_desc">Active member contributing to technical initiatives, workshops, events, and community activities.</p>
+                        </div>
+                    </div>
+
+                    <!-- 5. Hash Plus Ambassador -->
+                    <div class="timeline-node">
+                        <div class="timeline-marker"><i class="fas fa-star"></i></div>
+                        <div class="timeline-box glass-panel">
+                            <span class="timeline-tag" data-i18n="j_5_tag">Ambassador</span>
+                            <h3 data-i18n="j_5_title">Hash Plus Ambassador</h3>
+                            <p class="card-subtitle" data-i18n="j_5_sub">Community Leadership</p>
+                            <p data-i18n="j_5_desc">Representing Hash Plus and supporting community engagement and active participation in technical programs.</p>
+                        </div>
+                    </div>
+
+                    <!-- 6. Content Creation & Design Committee -->
+                    <div class="timeline-node">
+                        <div class="timeline-marker"><i class="fas fa-pen-nib"></i></div>
+                        <div class="timeline-box glass-panel">
+                            <span class="timeline-tag" data-i18n="j_6_tag">Committee Contributor</span>
+                            <h3 data-i18n="j_6_title">Content Creation & Design Committee</h3>
+                            <p class="card-subtitle" data-i18n="j_6_sub">Digital Communication</p>
+                            <p data-i18n="j_6_desc">Contributing to content creation, visual design, workshop posters, and digital communication materials.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Categorized Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="hash">#</span> <span data-i18n="section_skills">Skills_&_Competencies</span></h2>
+                <p class="section-subtitle" data-i18n="skills_subtitle">A practical mix of technical engineering, project planning, data preparation, and visual design.</p>
+
+                <div class="skills-categories-grid">
+
+                    <!-- Category 1: Project Management -->
+                    <div class="skill-category-card glass-panel fade-in-up">
+                        <div class="category-header">
+                            <i class="fas fa-list-check"></i>
+                            <h3 data-i18n="cat_pm">Project Management</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-check"></i> <span data-i18n="pm_skill_1">Project Planning</span></span> <span class="skill-badge">Core</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-check"></i> <span data-i18n="pm_skill_2">Scope Management</span></span> <span class="skill-badge">Agile</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-check"></i> <span data-i18n="pm_skill_3">Scheduling</span></span> <span class="skill-badge">Milestones</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-check"></i> <span data-i18n="pm_skill_4">Risk Management</span></span> <span class="skill-badge">Strategy</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-check"></i> <span data-i18n="pm_skill_5">Stakeholder Management</span></span> <span class="skill-badge">Communication</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Category 2: Technology -->
+                    <div class="skill-category-card glass-panel fade-in-up" style="animation-delay: 0.1s;">
+                        <div class="category-header">
+                            <i class="fas fa-code"></i>
+                            <h3 data-i18n="cat_tech">Technology</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item"><span class="skill-name"><i class="fab fa-flutter"></i> <span data-i18n="tech_skill_1">Flutter</span></span> <span class="skill-badge">Mobile</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-code"></i> <span data-i18n="tech_skill_2">Dart</span></span> <span class="skill-badge">Language</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-fire"></i> <span data-i18n="tech_skill_3">Firebase</span></span> <span class="skill-badge">Backend</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-network-wired"></i> <span data-i18n="tech_skill_4">REST APIs</span></span> <span class="skill-badge">Integration</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fab fa-github"></i> <span data-i18n="tech_skill_5">Git & GitHub</span></span> <span class="skill-badge">Version Control</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Category 3: Design & User Experience -->
+                    <div class="skill-category-card glass-panel fade-in-up" style="animation-delay: 0.2s;">
+                        <div class="category-header">
+                            <i class="fas fa-palette"></i>
+                            <h3 data-i18n="cat_design">Design & User Experience</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-object-group"></i> <span data-i18n="design_skill_1">UI Design</span></span> <span class="skill-badge">Visual</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-user-gear"></i> <span data-i18n="design_skill_2">UX Principles</span></span> <span class="skill-badge">User-Centric</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-border-all"></i> <span data-i18n="design_skill_3">Wireframing</span></span> <span class="skill-badge">Layout</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-mobile"></i> <span data-i18n="design_skill_4">Prototyping</span></span> <span class="skill-badge">Interactive</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fab fa-figma"></i> <span data-i18n="design_skill_5">Figma</span></span> <span class="skill-badge">Tool</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Category 4: Data & Analytics -->
+                    <div class="skill-category-card glass-panel fade-in-up" style="animation-delay: 0.3s;">
+                        <div class="category-header">
+                            <i class="fas fa-chart-pie"></i>
+                            <h3 data-i18n="cat_data">Data & Analytics</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-database"></i> <span data-i18n="data_skill_1">Data Preparation</span></span> <span class="skill-badge">Wrangling</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-broom"></i> <span data-i18n="data_skill_2">Data Cleaning</span></span> <span class="skill-badge">Quality</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-table"></i> <span data-i18n="data_skill_3">Pandas</span></span> <span class="skill-badge">Library</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fab fa-python"></i> <span data-i18n="data_skill_4">Python</span></span> <span class="skill-badge">Scripting</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-chart-line"></i> <span data-i18n="data_skill_5">Data Visualization</span></span> <span class="skill-badge">Reporting</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Category 5: Productivity & Digital Tools -->
+                    <div class="skill-category-card glass-panel fade-in-up" style="animation-delay: 0.4s;">
+                        <div class="category-header">
+                            <i class="fas fa-screwdriver-wrench"></i>
+                            <h3 data-i18n="cat_tools">Productivity & Digital Tools</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-pen-nib"></i> <span data-i18n="tool_skill_1">Canva</span></span> <span class="skill-badge">Graphics</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-book-bookmark"></i> <span data-i18n="tool_skill_2">Notion</span></span> <span class="skill-badge">Docs</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-file-excel"></i> <span data-i18n="tool_skill_3">Microsoft Office</span></span> <span class="skill-badge">Suite</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fab fa-google"></i> <span data-i18n="tool_skill_4">Google Workspace</span></span> <span class="skill-badge">Cloud</span></div>
+                            <div class="skill-item"><span class="skill-name"><i class="fas fa-laptop-code"></i> <span data-i18n="tool_skill_5">VS Code</span></span> <span class="skill-badge">IDE</span></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Leadership & Engagement Section -->
+        <section id="community" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="hash">#</span> <span data-i18n="section_community">Community_Leadership_&_Engagement</span></h2>
+                <p class="section-subtitle" data-i18n="community_subtitle">Empowering tech communities through active membership, ambassadorship, design, and workshop participation.</p>
+
+                <div class="achievements-grid">
+
+                    <div class="card-item glass-panel fade-in-up">
+                        <div class="card-header-icon"><i class="fas fa-users-gear"></i></div>
+                        <h4 data-i18n="comm_1_title">Hash Club Member</h4>
+                        <p class="card-desc" data-i18n="comm_1_desc">Active member of Hash Club contributing to technical initiatives, events, and community activities.</p>
+                    </div>
+
+                    <div class="card-item glass-panel fade-in-up" style="animation-delay: 0.1s;">
+                        <div class="card-header-icon"><i class="fas fa-award"></i></div>
+                        <h4 data-i18n="comm_2_title">Hash Plus Ambassador</h4>
+                        <p class="card-desc" data-i18n="comm_2_desc">Representing Hash Plus and supporting community engagement and participation in programs and activities.</p>
+                    </div>
+
+                    <div class="card-item glass-panel fade-in-up" style="animation-delay: 0.2s;">
+                        <div class="card-header-icon"><i class="fas fa-palette"></i></div>
+                        <h4 data-i18n="comm_3_title">Content Creation & Design Committee</h4>
+                        <p class="card-desc" data-i18n="comm_3_desc">Contributing to content creation, visual design, and digital communication materials.</p>
+                    </div>
+
+                    <div class="card-item glass-panel fade-in-up" style="animation-delay: 0.3s;">
+                        <div class="card-header-icon"><i class="fas fa-chalkboard-user"></i></div>
+                        <h4 data-i18n="comm_4_title">Workshops & Technical Events</h4>
+                        <p class="card-desc" data-i18n="comm_4_desc">Active participation in technical workshops, hackathons, and community learning events.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section (Image-Focused Portfolio Style) -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="hash">#</span> <span data-i18n="section_projects">Featured_Projects</span></h2>
+                <p class="section-subtitle" data-i18n="projects_subtitle">Explore real projects across mobile applications, data preparation, and visual design.</p>
+
+                <!-- Category Filters -->
+                <div class="project-filters fade-in-up">
+                    <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All Projects</button>
+                    <button class="filter-btn" data-filter="mobile" data-i18n="filter_mobile">📱 Mobile Applications</button>
+                    <button class="filter-btn" data-filter="data" data-i18n="filter_data">📊 Data Projects</button>
+                    <button class="filter-btn" data-filter="design" data-i18n="filter_design">🎨 Design & Content Projects</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+
+                    <!-- Project 1: Hash Plus -->
+                    <div class="project-card glass-panel fade-in-up" data-category="mobile">
+                        <span class="project-category-badge" data-i18n="filter_mobile">📱 Mobile Applications</span>
+                        
+                        <!-- Image Gallery Slider -->
+                        <div class="image-slider-container">
+                            <div class="slider-track">
+                                <div class="slide"><img src="images/hash_plus_2.png" alt="Hash Plus Home & Cart"></div>
+                                <div class="slide"><img src="images/hash_plus_1.png" alt="Hash Plus Favorites & Profile"></div>
+                            </div>
+                            <button class="slider-btn slider-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                            <button class="slider-btn slider-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+                            <div class="slider-dots"></div>
+                        </div>
+
+                        <h3 class="project-title" data-i18n="proj_1_title">Hash Plus</h3>
+                        <p class="project-desc" data-i18n="proj_1_desc">A comprehensive mobile e-commerce application built with Flutter featuring modern UI, favorites, cart management, and profile navigation.</p>
+
+                        <ul class="project-tech-list">
+                            <li>Flutter</li>
+                            <li>Dart</li>
+                            <li>E-Commerce</li>
+                        </ul>
+
+                        <div class="project-actions">
+                            <a href="https://github.com/amal8-pixel/my_flutter_app.git" target="_blank" class="btn-code-view">
+                                <i class="fab fa-github"></i> <span data-i18n="btn_view_code">GitHub Link</span>
+                            </a>
+                            <a href="https://github.com/amal8-pixel/my_flutter_app.git" target="_blank" class="btn-demo-view">
+                                <i class="fas fa-arrow-up-right-from-square"></i> <span data-i18n="btn_view_project">View Project</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Healthy App -->
+                    <div class="project-card glass-panel fade-in-up" data-category="mobile" style="animation-delay: 0.1s;">
+                        <span class="project-category-badge" data-i18n="filter_mobile">📱 Mobile Applications</span>
+                        
+                        <!-- Image Gallery Slider -->
+                        <div class="image-slider-container">
+                            <div class="slider-track">
+                                <div class="slide"><img src="images/healthy_food_1.png" alt="Healthy App Home"></div>
+                                <div class="slide"><img src="images/healthy_food_2.png" alt="Healthy App Products & Recipes"></div>
+                            </div>
+                            <button class="slider-btn slider-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                            <button class="slider-btn slider-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+                            <div class="slider-dots"></div>
+                        </div>
+
+                        <h3 class="project-title" data-i18n="proj_2_title">Healthy App</h3>
+                        <p class="project-desc" data-i18n="proj_2_desc">A wellness and nutrition tracking mobile app promoting healthy eating habits with product listings, recipes, and detailed meal screens.</p>
+
+                        <ul class="project-tech-list">
+                            <li>Flutter</li>
+                            <li>UI Design</li>
+                            <li>Health Tech</li>
+                        </ul>
+
+                        <div class="project-actions">
+                            <a href="https://github.com/amal8-pixel/healthy_app.git" target="_blank" class="btn-code-view">
+                                <i class="fab fa-github"></i> <span data-i18n="btn_view_code">GitHub Link</span>
+                            </a>
+                            <a href="https://github.com/amal8-pixel/healthy_app.git" target="_blank" class="btn-demo-view">
+                                <i class="fas fa-arrow-up-right-from-square"></i> <span data-i18n="btn_view_project">View Project</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Water Tracker (Enhanced Gallery Slider & GitHub Repo Link) -->
+                    <div class="project-card glass-panel fade-in-up" data-category="mobile" style="animation-delay: 0.2s;">
+                        <span class="project-category-badge" data-i18n="filter_mobile">📱 Mobile Applications</span>
+                        
+                        <!-- Professional Image Gallery Carousel (4 Screens) -->
+                        <div class="image-slider-container">
+                            <div class="slider-track">
+                                <div class="slide"><img src="images/water_tracker_1_1785184726651.png" alt="Home Screen"></div>
+                                <div class="slide"><img src="images/healthy_food_1.png" alt="Water Tracking Screen"></div>
+                                <div class="slide"><img src="images/water_tracker_1_1785184726651.png" alt="Daily Progress Screen"></div>
+                                <div class="slide"><img src="images/healthy_food_2.png" alt="Statistics Screen"></div>
+                            </div>
+                            <button class="slider-btn slider-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+                            <button class="slider-btn slider-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+                            <div class="slider-dots"></div>
+                        </div>
+
+                        <h3 class="project-title" data-i18n="proj_3_title">Water Tracker</h3>
+                        <p class="project-desc" data-i18n="proj_3_desc">Daily water intake tracking mobile application with hydration goal tracking, daily intake logs, and statistical insights.</p>
+
+                        <!-- Gallery Screen Badges -->
+                        <div class="gallery-badges">
+                            <span class="gallery-tag" data-i18n="wt_screen_1"><i class="fas fa-mobile-screen"></i> Home Screen</span>
+                            <span class="gallery-tag" data-i18n="wt_screen_2"><i class="fas fa-glass-water"></i> Water Tracking Screen</span>
+                            <span class="gallery-tag" data-i18n="wt_screen_3"><i class="fas fa-chart-line"></i> Daily Progress Screen</span>
+                            <span class="gallery-tag" data-i18n="wt_screen_4"><i class="fas fa-chart-pie"></i> Statistics Screen</span>
+                        </div>
+
+                        <ul class="project-tech-list">
+                            <li>Flutter</li>
+                            <li>App Design</li>
+                            <li>Hydration Tracking</li>
+                            <li>UI/UX</li>
+                        </ul>
+
+                        <div class="project-actions">
+                            <a href="https://github.com/amal8-pixel/water_tracker" target="_blank" class="btn-code-view">
+                                <i class="fab fa-github"></i> <span data-i18n="btn_wt_repo">GitHub Repository</span>
+                            </a>
+                            <a href="https://github.com/amal8-pixel/water_tracker" target="_blank" class="btn-demo-view">
+                                <i class="fas fa-arrow-up-right-from-square"></i> <span data-i18n="btn_view_project">View Project</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Tourism Data Preparation Project -->
+                    <div class="project-card glass-panel fade-in-up" data-category="data" style="animation-delay: 0.3s;">
+                        <span class="project-category-badge" data-i18n="filter_data">📊 Data Projects</span>
+                        
+                        <!-- Image Gallery Slider -->
+                        <div class="image-slider-container">
+                            <div class="slider-track">
+                                <div class="slide"><img src="images/data_project_1.png" alt="Tourism Data Dataset & Pandas Code"></div>
+                            </div>
+                            <div class="slider-dots"></div>
+                        </div>
+
+                        <h3 class="project-title" data-i18n="proj_4_title">Tourism Data Preparation Project</h3>
+                        <p class="project-desc" data-i18n="proj_4_desc">A data preparation project using Python and Pandas to clean and prepare tourism datasets for analysis. Tasks included data inspection, cleaning, handling missing values, preparation, and exporting cleaned datasets.</p>
+
+                        <ul class="project-tech-list">
+                            <li>Python</li>
+                            <li>Pandas</li>
+                            <li>Jupyter Notebook</li>
+                            <li>Data Cleaning</li>
+                        </ul>
+
+                        <div class="project-actions">
+                            <a href="https://github.com/amal8-pixel" target="_blank" class="btn-code-view">
+                                <i class="fab fa-github"></i> <span data-i18n="btn_view_code">GitHub Link</span>
+                            </a>
+                            <a href="https://github.com/amal8-pixel" target="_blank" class="btn-demo-view">
+                                <i class="fas fa-arrow-up-right-from-square"></i> <span data-i18n="btn_view_project">View Project</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Hash Club Designs -->
+                    <div class="project-card glass-panel fade-in-up" data-category="design" style="animation-delay: 0.4s;">
+                        <span class="project-category-badge" data-i18n="filter_design">🎨 Design & Content Projects</span>
+                        
+                        <!-- Image Gallery Slider -->
+                        <div class="image-slider-container">
+                            <div class="slider-track">
+                                <div class="slide"><img src="images/design_project_1.png" alt="Hash Club Post & Poster Designs"></div>
+                            </div>
+                            <div class="slider-dots"></div>
+                        </div>
+
+                        <h3 class="project-title" data-i18n="proj_5_title">Hash Club Designs</h3>
+                        <p class="project-desc" data-i18n="proj_5_desc">Visual designs and digital media materials created for Hash Club announcements, social media posts, workshop posters, and event visual identities.</p>
+
+                        <ul class="project-tech-list">
+                            <li>Canva</li>
+                            <li>Content Creation</li>
+                            <li>Visual Design</li>
+                        </ul>
+
+                        <div class="project-actions">
+                            <a href="https://github.com/amal8-pixel" target="_blank" class="btn-code-view">
+                                <i class="fab fa-github"></i> <span data-i18n="btn_view_code">GitHub Link</span>
+                            </a>
+                            <a href="https://github.com/amal8-pixel" target="_blank" class="btn-demo-view">
+                                <i class="fas fa-arrow-up-right-from-square"></i> <span data-i18n="btn_view_project">View Project</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Real Achievements Section -->
+        <section id="achievements" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="hash">#</span> <span data-i18n="section_achievements">Real_Achievements</span></h2>
+                <p class="section-subtitle" data-i18n="achievements_subtitle">Milestones in education, community leadership, app development, and data preparation.</p>
+                
+                <div class="achievements-grid">
+                    
+                    <div class="achievement-card glass-panel fade-in-up">
+                        <div class="card-header-icon"><i class="fas fa-star"></i></div>
+                        <h3 data-i18n="achieve_1_title">Hash Plus Ambassador</h3>
+                        <p data-i18n="achieve_1_desc">Representing Hash Plus and promoting active participation in technical initiatives.</p>
+                    </div>
+
+                    <div class="achievement-card glass-panel fade-in-up" style="animation-delay: 0.1s;">
+                        <div class="card-header-icon"><i class="fas fa-users-gear"></i></div>
+                        <h3 data-i18n="achieve_2_title">Active Member of Hash Club</h3>
+                        <p data-i18n="achieve_2_desc">Contributing to technical projects, community events, and collaborative activities.</p>
+                    </div>
+
+                    <div class="achievement-card glass-panel fade-in-up" style="animation-delay: 0.2s;">
+                        <div class="card-header-icon"><i class="fas fa-palette"></i></div>
+                        <h3 data-i18n="achieve_3_title">Content Creation & Design Contributor</h3>
+                        <p data-i18n="achieve_3_desc">Designing social media posts, workshop posters, and digital communication assets.</p>
+                    </div>
+
+                    <div class="achievement-card glass-panel fade-in-up" style="animation-delay: 0.3s;">
+                        <div class="card-header-icon"><i class="fas fa-chalkboard-user"></i></div>
+                        <h3 data-i18n="achieve_4_title">Technical Workshops & Events</h3>
+                        <p data-i18n="achieve_4_desc">Participating in technical events, workshops, and continuous skill-building activities.</p>
+                    </div>
+
+                    <div class="achievement-card glass-panel fade-in-up" style="animation-delay: 0.4s;">
+                        <div class="card-header-icon"><i class="fas fa-mobile-screen-button"></i></div>
+                        <h3 data-i18n="achieve_5_title">Multiple Mobile Applications</h3>
+                        <p data-i18n="achieve_5_desc">Engineered mobile apps including Hash Plus, Healthy App, and Water Tracker using Flutter.</p>
+                    </div>
+
+                    <div class="achievement-card glass-panel fade-in-up" style="animation-delay: 0.5s;">
+                        <div class="card-header-icon"><i class="fas fa-file-code"></i></div>
+                        <h3 data-i18n="achieve_6_title">Tourism Data Preparation Project</h3>
+                        <p data-i18n="achieve_6_desc">Completed end-to-end data cleaning, handling missing values, and dataset preparation using Python & Pandas.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Me Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title"><span class="hash">#</span> <span data-i18n="section_contact">Contact_Me</span></h2>
+                <p class="section-subtitle" style="text-align: center;" data-i18n="contact_subtitle">Let's connect for project management, mobile development, data preparation, or design collaborations.</p>
+
+                <div class="contact-card glass-panel fade-in-up">
+                    <h3 data-i18n="contact_title">Get In Touch</h3>
+                    
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" name="user_name" id="name" required placeholder=" ">
+                            <label for="name" data-i18n="contact_name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="user_email" id="email" required placeholder=" ">
+                            <label for="email" data-i18n="contact_email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="subject" id="subject" required placeholder=" ">
+                            <label for="subject" data-i18n="contact_subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" id="message" rows="5" required placeholder=" "></textarea>
+                            <label for="message" data-i18n="contact_message">Your Message</label>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">
+                            <span data-i18n="btn_send">Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+
+                    <div id="form-status" class="form-status"></div>
+
+                    <!-- Social Links Bar -->
+                    <div class="social-bar">
+                        <a href="https://github.com/amal8-pixel" target="_blank" class="social-icon" title="GitHub" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="social-icon" title="LinkedIn" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://x.com" target="_blank" class="social-icon" title="X (Twitter)" aria-label="X Twitter">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                        <a href="mailto:email@example.com" class="social-icon" title="Email" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <p class="footer-text">
+                    &copy; Amal Alzahrani | <span data-i18n="hero_title">Technology, Projects & Digital Solutions</span>
+                </p>
+                <p class="footer-rights" data-i18n="footer_rights">All Rights Reserved.</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
