@@ -12,11 +12,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&family=Fira+Code:wght@400;500;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap"
         rel="stylesheet">
 
     <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <!-- Styles -->
     <link rel="stylesheet" href="styles.css">
@@ -500,21 +500,16 @@
                         </div>
                     </div>
 
-                    <!-- Project 3: Water Tracker (Enhanced Gallery Slider & GitHub Repo Link) -->
+                    <!-- Project 3: Khutwah (خطوة) -->
                     <div class="project-card glass-panel fade-in-up" data-category="mobile"
                         style="animation-delay: 0.2s;">
                         <span class="project-category-badge" data-i18n="filter_mobile">📱 Mobile Applications</span>
 
-                        <!-- Professional Image Gallery Carousel (4 Screens) -->
+                        <!-- Image Gallery Slider -->
                         <div class="image-slider-container">
                             <div class="slider-track">
-                                <div class="slide"><img src="images/water_tracker_1_1785184726651.png"
-                                        alt="Home Screen"></div>
-                                <div class="slide"><img src="images/healthy_food_1.png" alt="Water Tracking Screen">
-                                </div>
-                                <div class="slide"><img src="images/water_tracker_1_1785184726651.png"
-                                        alt="Daily Progress Screen"></div>
-                                <div class="slide"><img src="images/healthy_food_2.png" alt="Statistics Screen"></div>
+                                <div class="slide"><img src="images/khutwah_1.jpg" alt="Khutwah Login, Signup & Challenge Path"></div>
+                                <div class="slide"><img src="images/khutwah_2.png" alt="Khutwah Timer & Focus Screen"></div>
                             </div>
                             <button class="slider-btn slider-prev" aria-label="Previous image"><i
                                     class="fas fa-chevron-left"></i></button>
@@ -523,35 +518,29 @@
                             <div class="slider-dots"></div>
                         </div>
 
-                        <h3 class="project-title" data-i18n="proj_3_title">Water Tracker</h3>
-                        <p class="project-desc" data-i18n="proj_3_desc">Daily water intake tracking mobile application
-                            with hydration goal tracking, daily intake logs, and statistical insights.</p>
+                        <h3 class="project-title" data-i18n="proj_3_title">Khutwah (خطوة)</h3>
+                        <p class="project-desc" data-i18n="proj_3_desc">A productivity and habit-building application designed to help users achieve their goals through challenge paths, daily habit tracking, and focused work sessions.</p>
 
                         <!-- Gallery Screen Badges -->
                         <div class="gallery-badges">
-                            <span class="gallery-tag" data-i18n="wt_screen_1"><i class="fas fa-mobile-screen"></i> Home
-                                Screen</span>
-                            <span class="gallery-tag" data-i18n="wt_screen_2"><i class="fas fa-glass-water"></i> Water
-                                Tracking Screen</span>
-                            <span class="gallery-tag" data-i18n="wt_screen_3"><i class="fas fa-chart-line"></i> Daily
-                                Progress Screen</span>
-                            <span class="gallery-tag" data-i18n="wt_screen_4"><i class="fas fa-chart-pie"></i>
-                                Statistics Screen</span>
+                            <span class="gallery-tag" data-i18n="kh_screen_1"><i class="fas fa-right-to-bracket"></i> Login Screen</span>
+                            <span class="gallery-tag" data-i18n="kh_screen_2"><i class="fas fa-user-plus"></i> Sign Up Screen</span>
+                            <span class="gallery-tag" data-i18n="kh_screen_3"><i class="fas fa-map-signs"></i> Challenge Path</span>
+                            <span class="gallery-tag" data-i18n="kh_screen_4"><i class="fas fa-stopwatch"></i> Timer Screen</span>
                         </div>
 
                         <ul class="project-tech-list">
                             <li>Flutter</li>
-                            <li>App Design</li>
-                            <li>Hydration Tracking</li>
-                            <li>UI/UX</li>
+                            <li>Dart</li>
+                            <li>UI Design</li>
                         </ul>
 
                         <div class="project-actions">
-                            <a href="https://github.com/amal8-pixel/water_tracker" target="_blank"
+                            <a href="https://github.com/amal8-pixel" target="_blank"
                                 class="btn-code-view">
-                                <i class="fab fa-github"></i> <span data-i18n="btn_wt_repo">GitHub Repository</span>
+                                <i class="fab fa-github"></i> <span data-i18n="btn_view_code">GitHub Link</span>
                             </a>
-                            <a href="https://github.com/amal8-pixel/water_tracker" target="_blank"
+                            <a href="https://github.com/amal8-pixel" target="_blank"
                                 class="btn-demo-view">
                                 <i class="fas fa-arrow-up-right-from-square"></i> <span
                                     data-i18n="btn_view_project">View Project</span>
@@ -567,16 +556,41 @@
                         <!-- Image Gallery Slider -->
                         <div class="image-slider-container">
                             <div class="slider-track">
-                                <div class="slide"><img src="images/data_project_1.png"
-                                        alt="Tourism Data Dataset & Pandas Code"></div>
+                                <div class="slide">
+                                    <img src="images/tourism_1.png" alt="Dataset Preview – df.head() Tourism Table">
+                                    <div class="slide-caption">Dataset Preview</div>
+                                </div>
+                                <div class="slide">
+                                    <img src="images/tourism_2.png" alt="Handling Missing Values – df.isnull().sum()">
+                                    <div class="slide-caption">Handling Missing Values</div>
+                                </div>
+                                <div class="slide">
+                                    <img src="images/tourism_3.png" alt="Cleaned Dataset Output – df.clean.to_csv &amp; Export">
+                                    <div class="slide-caption">Cleaned Dataset Output</div>
+                                </div>
                             </div>
+                            <button class="slider-btn slider-prev" aria-label="Previous image"><i
+                                    class="fas fa-chevron-left"></i></button>
+                            <button class="slider-btn slider-next" aria-label="Next image"><i
+                                    class="fas fa-chevron-right"></i></button>
                             <div class="slider-dots"></div>
                         </div>
 
                         <h3 class="project-title" data-i18n="proj_4_title">Tourism Data Preparation Project</h3>
                         <p class="project-desc" data-i18n="proj_4_desc">A data preparation project using Python and
-                            Pandas to clean and prepare tourism datasets for analysis. Tasks included data inspection,
-                            cleaning, handling missing values, preparation, and exporting cleaned datasets.</p>
+                            Pandas to clean, process, and prepare tourism datasets for analysis. Tasks included data
+                            inspection, cleaning, handling missing values, data preparation, and exporting the cleaned
+                            dataset.</p>
+
+                        <!-- Gallery Screen Badges -->
+                        <div class="gallery-badges">
+                            <span class="gallery-tag"><i class="fas fa-table"></i> Dataset Preview</span>
+                            <span class="gallery-tag"><i class="fab fa-python"></i> Python Code</span>
+                            <span class="gallery-tag"><i class="fas fa-broom"></i> Data Cleaning Process</span>
+                            <span class="gallery-tag"><i class="fas fa-circle-exclamation"></i> Handling Missing Values</span>
+                            <span class="gallery-tag"><i class="fas fa-file-csv"></i> Cleaned Dataset Output</span>
+                            <span class="gallery-tag"><i class="fas fa-file-lines"></i> Final Project Report</span>
+                        </div>
 
                         <ul class="project-tech-list">
                             <li>Python</li>
@@ -701,54 +715,127 @@
                 <p class="section-subtitle" style="text-align: center;" data-i18n="contact_subtitle">Let's connect for
                     project management, mobile development, data preparation, or design collaborations.</p>
 
-                <div class="contact-card glass-panel fade-in-up">
-                    <h3 data-i18n="contact_title">Get In Touch</h3>
+                <div class="contact-layout fade-in-up">
 
-                    <form id="contact-form" class="contact-form">
-                        <div class="form-group">
-                            <input type="text" name="user_name" id="name" required placeholder=" ">
-                            <label for="name" data-i18n="contact_name">Your Name</label>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" name="user_email" id="email" required placeholder=" ">
-                            <label for="email" data-i18n="contact_email">Your Email</label>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" name="subject" id="subject" required placeholder=" ">
-                            <label for="subject" data-i18n="contact_subject">Subject</label>
-                        </div>
-                        <div class="form-group">
-                            <textarea name="message" id="message" rows="5" required placeholder=" "></textarea>
-                            <label for="message" data-i18n="contact_message">Your Message</label>
+                    <!-- LEFT: Contact Form -->
+                    <div class="contact-form-panel glass-panel">
+                        <div class="contact-panel-header">
+                            <div class="contact-panel-icon"><i class="fas fa-paper-plane"></i></div>
+                            <div>
+                                <h3 data-i18n="contact_title">Send a Message</h3>
+                                <p class="contact-panel-sub" data-i18n="contact_form_sub">Fill in the form and I'll get back to you.</p>
+                            </div>
                         </div>
 
-                        <button type="submit" class="btn-submit">
-                            <span data-i18n="btn_send">Send Message</span>
-                            <i class="fas fa-paper-plane"></i>
-                        </button>
-                    </form>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" name="user_name" id="name" required placeholder=" ">
+                                    <label for="name" data-i18n="contact_name">Your Name</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" name="user_email" id="email" required placeholder=" ">
+                                    <label for="email" data-i18n="contact_email">Your Email</label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" name="subject" id="subject" required placeholder=" ">
+                                <label for="subject" data-i18n="contact_subject">Subject</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea name="message" id="message" rows="5" required placeholder=" "></textarea>
+                                <label for="message" data-i18n="contact_message">Your Message</label>
+                            </div>
 
-                    <div id="form-status" class="form-status"></div>
+                            <button type="submit" class="btn-submit" id="submit-btn">
+                                <span data-i18n="btn_send">Send Message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
 
-                    <!-- Social Links Bar -->
-                    <div class="social-bar">
-                        <a href="https://github.com/amal8-pixel" target="_blank" class="social-icon" title="GitHub"
-                            aria-label="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://linkedin.com" target="_blank" class="social-icon" title="LinkedIn"
-                            aria-label="LinkedIn">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="https://x.com" target="_blank" class="social-icon" title="X (Twitter)"
-                            aria-label="X Twitter">
-                            <i class="fab fa-x-twitter"></i>
-                        </a>
-                        <a href="mailto:email@example.com" class="social-icon" title="Email" aria-label="Email">
-                            <i class="fas fa-envelope"></i>
-                        </a>
+                        <div id="form-status" class="form-status"></div>
                     </div>
-                </div>
+
+                    <!-- RIGHT: Contact Info & Social Links -->
+                    <div class="contact-info-panel">
+
+                        <!-- Greeting Card -->
+                        <div class="contact-greeting glass-panel">
+                            <div class="greeting-glow"></div>
+                            <h3 class="greeting-title" data-i18n="contact_greeting_title">Let's Work Together</h3>
+                            <p class="greeting-text" data-i18n="contact_greeting_desc">I'm open to collaborations in project management, mobile development, data preparation, and digital design. Reach out through any channel below.</p>
+                        </div>
+
+                        <!-- Social Connect Cards -->
+                        <div class="contact-socials-block">
+                            <p class="socials-heading" data-i18n="contact_connect">Connect with me</p>
+
+                            <div class="social-cards-stack">
+
+                                <!-- LinkedIn -->
+                                <a href="https://www.linkedin.com/in/amalalzahrani77" target="_blank"
+                                    rel="noopener noreferrer" class="social-connect-card" id="linkedin-card"
+                                    aria-label="LinkedIn Profile">
+                                    <div class="scc-icon linkedin-icon">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </div>
+                                    <div class="scc-info">
+                                        <span class="scc-platform">LinkedIn</span>
+                                        <span class="scc-handle">amalalzahrani77</span>
+                                    </div>
+                                    <i class="fas fa-arrow-up-right-from-square scc-arrow"></i>
+                                </a>
+
+                                <!-- X (Twitter) -->
+                                <a href="https://x.com/personnnnn29" target="_blank"
+                                    rel="noopener noreferrer" class="social-connect-card" id="x-twitter-card"
+                                    aria-label="X Twitter Profile">
+                                    <div class="scc-icon x-icon">
+                                        <i class="fab fa-x-twitter"></i>
+                                    </div>
+                                    <div class="scc-info">
+                                        <span class="scc-platform">X (Twitter)</span>
+                                        <span class="scc-handle">@personnnnn29</span>
+                                    </div>
+                                    <i class="fas fa-arrow-up-right-from-square scc-arrow"></i>
+                                </a>
+
+                                <!-- GitHub -->
+                                <a href="https://github.com/amal8-pixel" target="_blank"
+                                    rel="noopener noreferrer" class="social-connect-card" id="github-card"
+                                    aria-label="GitHub Profile">
+                                    <div class="scc-icon github-icon">
+                                        <i class="fab fa-github"></i>
+                                    </div>
+                                    <div class="scc-info">
+                                        <span class="scc-platform">GitHub</span>
+                                        <span class="scc-handle">amal8-pixel</span>
+                                    </div>
+                                    <i class="fas fa-arrow-up-right-from-square scc-arrow"></i>
+                                </a>
+
+                            </div>
+                        </div>
+
+                        <!-- Social Icon Bar -->
+                        <div class="social-bar">
+                            <a href="https://github.com/amal8-pixel" target="_blank" rel="noopener noreferrer"
+                                class="social-icon" title="GitHub" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/amalalzahrani77" target="_blank"
+                                rel="noopener noreferrer" class="social-icon" title="LinkedIn" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://x.com/personnnnn29" target="_blank" rel="noopener noreferrer"
+                                class="social-icon" title="X (Twitter)" aria-label="X Twitter">
+                                <i class="fab fa-x-twitter"></i>
+                            </a>
+                        </div>
+
+                    </div><!-- end contact-info-panel -->
+
+                </div><!-- end contact-layout -->
             </div>
         </section>
 

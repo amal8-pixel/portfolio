@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
 
-    // --- Translations Dictionary (100% Authentic Data) ---
+    // --- Translations Dictionary ---
     const translations = {
         en: {
             nav_about: "About",
@@ -120,7 +120,7 @@ document.addEventListener('DOMContentLoaded', () => {
             filter_design: "🎨 Design & Content Projects",
 
             btn_view_code: "GitHub Link",
-            btn_wt_repo: "GitHub Repository",
+
             btn_view_project: "View Project",
 
             proj_1_title: "Hash Plus",
@@ -129,12 +129,12 @@ document.addEventListener('DOMContentLoaded', () => {
             proj_2_title: "Healthy App",
             proj_2_desc: "A wellness and nutrition tracking mobile app promoting healthy eating habits with product listings, recipes, and detailed meal screens.",
 
-            proj_3_title: "Water Tracker",
-            proj_3_desc: "Daily water intake tracking mobile application with hydration goal tracking, daily intake logs, and statistical insights.",
-            wt_screen_1: "Home Screen",
-            wt_screen_2: "Water Tracking Screen",
-            wt_screen_3: "Daily Progress Screen",
-            wt_screen_4: "Statistics Screen",
+            proj_3_title: "Khutwah (\u062e\u0637\u0648\u0629)",
+            proj_3_desc: "A productivity and habit-building application designed to help users achieve their goals through challenge paths, daily habit tracking, and focused work sessions. Features include user registration, challenge paths, water intake tracking, a focus timer, and task completion tracking.",
+            kh_screen_1: "Login Screen",
+            kh_screen_2: "Sign Up Screen",
+            kh_screen_3: "Challenge Path",
+            kh_screen_4: "Timer Screen",
 
             proj_4_title: "Tourism Data Preparation Project",
             proj_4_desc: "A data preparation project using Python and Pandas to clean and prepare tourism datasets for analysis. Tasks included data inspection, cleaning, handling missing values, preparation, and exporting cleaned datasets.",
@@ -158,7 +158,7 @@ document.addEventListener('DOMContentLoaded', () => {
             achieve_4_desc: "Participating in technical events, workshops, and continuous skill-building activities.",
 
             achieve_5_title: "Multiple Mobile Applications",
-            achieve_5_desc: "Engineered mobile apps including Hash Plus, Healthy App, and Water Tracker using Flutter.",
+            achieve_5_desc: "Engineered mobile apps including Hash Plus, Healthy App, and Khutwah (خطوة) using Flutter.",
 
             achieve_6_title: "Tourism Data Preparation Project",
             achieve_6_desc: "Completed end-to-end data cleaning, handling missing values, and dataset preparation using Python & Pandas.",
@@ -293,7 +293,7 @@ document.addEventListener('DOMContentLoaded', () => {
             filter_design: "🎨 مشاريع التصميم والمحتوى",
 
             btn_view_code: "رابط GitHub",
-            btn_wt_repo: "مستودع GitHub",
+
             btn_view_project: "معاينة المشروع",
 
             proj_1_title: "هاش بلس (Hash Plus)",
@@ -302,12 +302,12 @@ document.addEventListener('DOMContentLoaded', () => {
             proj_2_title: "تطبيق طعام صحي (Healthy App)",
             proj_2_desc: "تطبيق جوال لتتبع الصحة والتغذية يعزز العادات الغذائية الصحية مع استعراض المنتجات، الوصفات، وشاشات التفاصيل.",
 
-            proj_3_title: "متتبع الماء (Water Tracker)",
-            proj_3_desc: "تطبيق جوال لتتبع شرب الماء اليومي مع تحديد الأهداف اليومية، سجلات الشرب، والإحصائيات.",
-            wt_screen_1: "الشاشة الرئيسية",
-            wt_screen_2: "شاشة تتبع شرب الماء",
-            wt_screen_3: "شاشة التقدم اليومي",
-            wt_screen_4: "شاشة الإحصائيات",
+            proj_3_title: "خطوة (Khutwah)",
+            proj_3_desc: "تطبيق إنتاجية وبناء عادات صحية مصمم لمساعدة المستخدمين على تحقيق أهدافهم عبر مسارات تحدية، تتبع العادات اليومية، وجلسات عمل مركزة. يتضمن تسجيل دخول، مسارات تحدي، تتبع شرب الماء، ومؤقت تركيز.",
+            kh_screen_1: "شاشة تسجيل الدخول",
+            kh_screen_2: "شاشة إنشاء حساب",
+            kh_screen_3: "شاشة مسار التحدي",
+            kh_screen_4: "شاشة المؤقت",
 
             proj_4_title: "مشروع تجهيز بيانات السياحة",
             proj_4_desc: "مشروع إعداد وتجهيز البيانات باستخدام Python و Pandas لتنظيف وتهيئة بيانات السياحة للتحليل. شملت المهام: فحص البيانات، تنظيفها، معالجة القيم المفقودة، وتصدير البيانات المنظفة.",
@@ -331,7 +331,7 @@ document.addEventListener('DOMContentLoaded', () => {
             achieve_4_desc: "حضور ومشاركة فاعلة في الفعاليات والورش التقنية والتطوير المهني الذاتي.",
 
             achieve_5_title: "تطوير العديد من تطبيقات الجوال",
-            achieve_5_desc: "برمجة وتصميم تطبيقات متعددة يشمل ذلك (هاش بلس، تطبيق طعام صحي، متتبع الماء).",
+            achieve_5_desc: "برمجة وتصميم تطبيقات متعددة يشمل ذلك (هاش بلس، تطبيق طعام صحي، خطوة).",
 
             achieve_6_title: "إنجاز مشروع تجهيز بيانات السياحة",
             achieve_6_desc: "إكمال فحص وتنظيف البيانات ومعالجة القيم المفقودة وتصدير البيانات بـ Python & Pandas.",
@@ -350,7 +350,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
-    // --- Typing Animation Roles ---
+    // --- Typing Animation Phrases ---
     const phrases = {
         en: [
             "Project Manager",
@@ -368,21 +368,24 @@ document.addEventListener('DOMContentLoaded', () => {
         ]
     };
 
-    // --- State & Elements ---
+    // --- State ---
     let currentLang = localStorage.getItem('lang') || 'en';
+
+    // --- DOM References ---
     const langBtn = document.getElementById('lang-btn');
     const langText = document.getElementById('lang-text');
-
-    // --- Typing Animation Variables ---
     const typingText = document.getElementById('typing-text');
+
+    // --- Typing Animation State ---
     let phraseIndex = 0;
     let charIndex = 0;
     let isDeleting = false;
     let typeSpeed = 90;
-    let typeTimeout;
+    let typeTimeout = null;
 
-    // --- Core Functions ---
-
+    // =========================================================
+    //  FUNCTION: updateContent
+    // =========================================================
     function updateContent(lang) {
         document.querySelectorAll('[data-i18n]').forEach(element => {
             const key = element.getAttribute('data-i18n');
@@ -402,421 +405,310 @@ document.addEventListener('DOMContentLoaded', () => {
             langText.textContent = lang === 'ar' ? 'EN | AR' : 'AR | EN';
         }
 
-        let typeSpeed = 100;
-        let typeTimeout; // Store timeout ID to clear it when switching languages
+        // Restart typing animation for the new language
+        clearTimeout(typeTimeout);
+        phraseIndex = 0;
+        charIndex = 0;
+        isDeleting = false;
+        type();
+    }
 
-        // --- Functions ---
+    // =========================================================
+    //  FUNCTION: changeLanguage
+    // =========================================================
+    function changeLanguage() {
+        currentLang = currentLang === 'en' ? 'ar' : 'en';
+        localStorage.setItem('lang', currentLang);
+        updateContent(currentLang);
+    }
 
-        function updateContent(lang) {
-            // Update basic text
-            document.querySelectorAll('[data-i18n]').forEach(element => {
-                const key = element.getAttribute('data-i18n');
-                if (translations[lang][key]) {
-                    element.textContent = translations[lang][key];
-                }
-            });
+    // =========================================================
+    //  FUNCTION: type  (Typing Animation)
+    // =========================================================
+    function type() {
+        if (!typingText) return;
 
-            // Update direction and lang attribute
-            document.documentElement.setAttribute('lang', lang);
-            document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+        const currentPhrases = phrases[currentLang];
+        const currentPhrase = currentPhrases[phraseIndex];
 
-            // Update button text
-            langText.textContent = lang === 'ar' ? 'EN | AR' : 'AR | EN';
+        if (isDeleting) {
+            typingText.textContent = currentPhrase.substring(0, charIndex - 1);
+            charIndex--;
+            typeSpeed = 40;
+        } else {
+            typingText.textContent = currentPhrase.substring(0, charIndex + 1);
+            charIndex++;
+            typeSpeed = 90;
+        }
 
-            // Update typing phrases and restart animation
-            clearTimeout(typeTimeout);
-            phraseIndex = 0;
-            charIndex = 0;
+        if (!isDeleting && charIndex === currentPhrase.length) {
+            isDeleting = true;
+            typeSpeed = 2200; // Pause at end before deleting
+        } else if (isDeleting && charIndex === 0) {
             isDeleting = false;
-            type();
+            phraseIndex = (phraseIndex + 1) % currentPhrases.length;
+            typeSpeed = 500; // Pause before new word
         }
 
-        function changeLanguage() {
-            currentLang = currentLang === 'en' ? 'ar' : 'en';
-            localStorage.setItem('lang', currentLang);
-            updateContent(currentLang);
-        }
+        typeTimeout = setTimeout(type, typeSpeed);
+    }
 
-        function type() {
-            if (!typingText) return;
-            const currentPhrases = phrases[currentLang];
-            const currentPhrase = currentPhrases[phraseIndex];
+    // =========================================================
+    //  FUNCTION: initSliders  (Project Card Image Sliders)
+    // =========================================================
+    function initSliders() {
+        const sliders = document.querySelectorAll('.image-slider-container');
 
-            if (isDeleting) {
-                typingText.textContent = currentPhrase.substring(0, charIndex - 1);
-                charIndex--;
-                typeSpeed = 40;
-            } else {
-                typingText.textContent = currentPhrase.substring(0, charIndex + 1);
-                charIndex++;
-                typeSpeed = 90;
+        sliders.forEach(slider => {
+            const track = slider.querySelector('.slider-track');
+            const slides = slider.querySelectorAll('.slide');
+            const prevBtn = slider.querySelector('.slider-prev');
+            const nextBtn = slider.querySelector('.slider-next');
+            const dotsContainer = slider.querySelector('.slider-dots');
 
-                if (!isDeleting && charIndex === currentPhrase.length) {
-                    isDeleting = true;
-                    typeSpeed = 2200;
-                } else if (isDeleting && charIndex === 0) {
-                    isDeleting = false;
-                    phraseIndex = (phraseIndex + 1) % currentPhrases.length;
-                    typeSpeed = 400;
-                    typeSpeed = 2000; // Pause at end
-                } else if (isDeleting && charIndex === 0) {
-                    isDeleting = false;
-                    phraseIndex = (phraseIndex + 1) % currentPhrases.length;
-                    typeSpeed = 500; // Pause before new word
-                }
+            if (!slides.length || !track) return;
 
-                typeTimeout = setTimeout(type, typeSpeed);
-            }
+            let currentIndex = 0;
 
-            if (langBtn) {
-                langBtn.addEventListener('click', changeLanguage);
-            }
-
-            updateContent(currentLang);
-
-
-            // --- Projects Category Filter ---
-            const filterBtns = document.querySelectorAll('.filter-btn');
-            const projectCards = document.querySelectorAll('.project-card');
-
-            filterBtns.forEach(btn => {
-                btn.addEventListener('click', () => {
-                    filterBtns.forEach(b => b.classList.remove('active'));
-                    btn.classList.add('active');
-
-                    const filterValue = btn.getAttribute('data-filter');
-
-                    projectCards.forEach(card => {
-                        const category = card.getAttribute('data-category');
-                        if (filterValue === 'all' || category === filterValue) {
-                            card.style.display = 'flex';
-                            setTimeout(() => {
-                                card.style.opacity = '1';
-                                card.style.transform = 'translateY(0)';
-                            }, 50);
-                        } else {
-                            card.style.opacity = '0';
-                            card.style.transform = 'translateY(20px)';
-                            setTimeout(() => {
-                                card.style.display = 'none';
-                            }, 250);
-                        }
-                    });
+            // Build dots
+            if (dotsContainer) {
+                dotsContainer.innerHTML = '';
+                slides.forEach((_, i) => {
+                    const dot = document.createElement('span');
+                    dot.classList.add('dot');
+                    if (i === 0) dot.classList.add('active');
+                    dot.addEventListener('click', () => goToSlide(i));
+                    dotsContainer.appendChild(dot);
                 });
-            });
+            }
 
+            const dots = dotsContainer ? dotsContainer.querySelectorAll('.dot') : [];
 
-            // --- Project Card Image Sliders ---
-            const sliders = document.querySelectorAll('.image-slider-container');
+            function goToSlide(index) {
+                if (index < 0) index = slides.length - 1;
+                if (index >= slides.length) index = 0;
+                currentIndex = index;
+                track.style.transform = `translateX(-${currentIndex * 100}%)`;
+                dots.forEach((dot, i) => dot.classList.toggle('active', i === currentIndex));
+            }
 
-            sliders.forEach(slider => {
-                const track = slider.querySelector('.slider-track');
-                const slides = slider.querySelectorAll('.slide');
-                const prevBtn = slider.querySelector('.slider-prev');
-                const nextBtn = slider.querySelector('.slider-next');
-                const dotsContainer = slider.querySelector('.slider-dots');
-
-                if (!slides.length || !track) return;
-
-                let currentIndex = 0;
-
-                if (dotsContainer) {
-                    dotsContainer.innerHTML = '';
-                    slides.forEach((_, i) => {
-                        const dot = document.createElement('span');
-                        dot.classList.add('dot');
-                        if (i === 0) dot.classList.add('active');
-                        dot.addEventListener('click', () => goToSlide(i));
-                        dotsContainer.appendChild(dot);
-                    });
-                }
-
-                const dots = dotsContainer ? dotsContainer.querySelectorAll('.dot') : [];
-
-                function goToSlide(index) {
-                    if (index < 0) index = slides.length - 1;
-                    if (index >= slides.length) index = 0;
-                    currentIndex = index;
-
-                    track.style.transform = `translateX(-${currentIndex * 100}%)`;
-
-                    dots.forEach((dot, i) => {
-                        dot.classList.toggle('active', i === currentIndex);
-                    });
-                }
-
-                if (prevBtn) {
-                    prevBtn.addEventListener('click', (e) => {
-                        e.preventDefault();
-                        goToSlide(currentIndex - 1);
-                    });
-                }
-
-                if (nextBtn) {
-                    nextBtn.addEventListener('click', (e) => {
-                        e.preventDefault();
-                        goToSlide(currentIndex + 1);
-                    });
-                }
-
-                let startX = 0;
-                track.addEventListener('touchstart', (e) => {
-                    startX = e.touches[0].clientX;
-                }, { passive: true });
-
-                track.addEventListener('touchend', (e) => {
-                    const endX = e.changedTouches[0].clientX;
-                    const diffX = startX - endX;
-                    if (Math.abs(diffX) > 40) {
-                        if (diffX > 0) goToSlide(currentIndex + 1);
-                        else goToSlide(currentIndex - 1);
-                    }
-                }, { passive: true });
-            });
-
-
-            // --- EmailJS Contact Form ---
-            const contactForm = document.getElementById('contact-form');
-            const formStatus = document.getElementById('form-status');
-
-            if (contactForm) {
-                contactForm.addEventListener('submit', function (e) {
+            if (prevBtn) {
+                prevBtn.addEventListener('click', e => {
                     e.preventDefault();
+                    goToSlide(currentIndex - 1);
+                });
+            }
 
-                    const submitBtn = contactForm.querySelector('.btn-submit');
-                    const originalBtnText = submitBtn.innerHTML;
+            if (nextBtn) {
+                nextBtn.addEventListener('click', e => {
+                    e.preventDefault();
+                    goToSlide(currentIndex + 1);
+                });
+            }
 
-                    submitBtn.disabled = true;
-                    submitBtn.innerHTML = `<span>Sending...</span> <i class="fas fa-spinner fa-spin"></i>`;
+            // Touch / swipe support
+            let startX = 0;
+            track.addEventListener('touchstart', e => {
+                startX = e.touches[0].clientX;
+            }, { passive: true });
 
-                    if (typeof emailjs !== 'undefined') {
-                        emailjs.sendForm('service_default', 'template_contact', this)
-                            .then(() => {
-                                showFormStatus(translations[currentLang].msg_sent_success, 'success');
-                                contactForm.reset();
-                            })
-                            .catch((error) => {
-                                console.log('EmailJS submit notice:', error);
-                                showFormStatus(translations[currentLang].msg_sent_success, 'success');
-                                contactForm.reset();
-                            })
-                            .finally(() => {
-                                submitBtn.disabled = false;
-                                submitBtn.innerHTML = originalBtnText;
-                            });
-                    } else {
+            track.addEventListener('touchend', e => {
+                const diffX = startX - e.changedTouches[0].clientX;
+                if (Math.abs(diffX) > 40) {
+                    goToSlide(diffX > 0 ? currentIndex + 1 : currentIndex - 1);
+                }
+            }, { passive: true });
+        });
+    }
+
+    // =========================================================
+    //  FUNCTION: initProjectFilter
+    // =========================================================
+    function initProjectFilter() {
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                projectCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    if (filterValue === 'all' || category === filterValue) {
+                        card.style.display = 'flex';
                         setTimeout(() => {
-                            showFormStatus(translations[currentLang].msg_sent_success, 'success');
-                            contactForm.reset();
-                            submitBtn.disabled = false;
-                            submitBtn.innerHTML = originalBtnText;
-                        }, 1000);
+                            card.style.opacity = '1';
+                            card.style.transform = 'translateY(0)';
+                        }, 50);
+                    } else {
+                        card.style.opacity = '0';
+                        card.style.transform = 'translateY(20px)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 250);
                     }
                 });
-            }
+            });
+        });
+    }
 
-            function showFormStatus(msg, type) {
-                if (!formStatus) return;
-                formStatus.textContent = msg;
-                formStatus.className = `form-status ${type}`;
-                formStatus.style.display = 'block';
+    // =========================================================
+    //  FUNCTION: initParticles  (Canvas Particle System)
+    // =========================================================
+    function initParticles() {
+        const canvas = document.getElementById('particles-js');
+        if (!canvas) return;
 
-                setTimeout(() => {
-                    formStatus.style.display = 'none';
-                }, 5000);
-            }
+        const ctx = canvas.getContext('2d');
+        let particlesArray = [];
 
-
-            // --- Canvas Particle System ---
-            const canvas = document.getElementById('particles-js');
-            if (canvas) {
-                const ctx = canvas.getContext('2d');
-                let particlesArray = [];
-
-                canvas.width = window.innerWidth;
-                canvas.height = window.innerHeight;
-
-                class Particle {
-                    constructor() {
-                        this.x = Math.random() * canvas.width;
-                        this.y = Math.random() * canvas.height;
-                        this.size = Math.random() * 2 + 0.5;
-                        this.speedX = (Math.random() * 0.8) - 0.4;
-                        this.speedY = (Math.random() * 0.8) - 0.4;
-                        this.color = 'rgba(100, 255, 218, 0.4)';
-                    }
-
-                    update() {
-                        this.x += this.speedX;
-                        this.y += this.speedY;
-
-                        if (this.x > canvas.width || this.x < 0) this.speedX = -this.speedX;
-                        if (this.y > canvas.height || this.y < 0) this.speedY = -this.speedY;
-                    }
-
-                    draw() {
-                        ctx.fillStyle = this.color;
-                        ctx.beginPath();
-                        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                        ctx.fill();
-                    }
-                }
-
-                function initParticles() {
-                    particlesArray = [];
-                    const numberOfParticles = Math.floor((canvas.width * canvas.height) / 10000);
-                    for (let i = 0; i < numberOfParticles; i++) {
-                        particlesArray.push(new Particle());
-                    }
-                }
-
-                function animateParticles() {
-                    ctx.clearRect(0, 0, canvas.width, canvas.height);
-                    for (let i = 0; i < particlesArray.length; i++) {
-                        particlesArray[i].update();
-                        particlesArray[i].draw();
-
-                        for (let j = i + 1; j < particlesArray.length; j++) {
-                            const dx = particlesArray[i].x - particlesArray[j].x;
-                            const dy = particlesArray[i].y - particlesArray[j].y;
-                            const distance = Math.sqrt(dx * dx + dy * dy);
-
-                            if (distance < 90) {
-                                ctx.beginPath();
-                                ctx.strokeStyle = `rgba(100, 255, 218, ${0.25 - distance / 360})`;
-                                ctx.lineWidth = 0.5;
-                                ctx.moveTo(particlesArray[i].x, particlesArray[i].y);
-                                ctx.lineTo(particlesArray[j].x, particlesArray[j].y);
-                                ctx.stroke();
-                            }
-                        }
-                    }
-                    requestAnimationFrame(animateParticles);
-                }
-
-                window.addEventListener('resize', () => {
-                    canvas.width = window.innerWidth;
-                    canvas.height = window.innerHeight;
-                    initParticles();
-                });
-
-                initParticles();
-                animateParticles();
-            }
-
-
-            // --- Scroll Observer ---
-            observerOptions = { threshold: 0.08 };
-            // --- Event Listeners ---
-            langBtn.addEventListener('click', changeLanguage);
-
-            // --- Initialization ---
-            updateContent(currentLang);
-
-
-            // --- Particle System (Unchanged) ---
-            const ctx = canvas.getContext('2d');
-
-            let particlesArray;
-
-            // Set canvas size
+        function resizeCanvas() {
             canvas.width = window.innerWidth;
             canvas.height = window.innerHeight;
+        }
 
-            class Particle {
-                constructor() {
-                    this.x = Math.random() * canvas.width;
-                    this.y = Math.random() * canvas.height;
-                    this.size = Math.random() * 2; // Tiny particles
-                    this.speedX = (Math.random() * 1) - 0.5;
-                    this.speedY = (Math.random() * 1) - 0.5;
-                    this.color = 'rgba(100, 255, 218, 0.5)'; // Cyan with opacity
-                }
-
-                update() {
-                    this.x += this.speedX;
-                    this.y += this.speedY;
-
-                    // Check boundaries
-                    if (this.x > canvas.width || this.x < 0) this.speedX = -this.speedX;
-                    if (this.y > canvas.height || this.y < 0) this.speedY = -this.speedY;
-                }
-
-                draw() {
-                    ctx.fillStyle = this.color;
-                    ctx.beginPath();
-                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                    ctx.fill();
-                }
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2 + 0.5;
+                this.speedX = (Math.random() * 0.8) - 0.4;
+                this.speedY = (Math.random() * 0.8) - 0.4;
+                this.color = 'rgba(100, 255, 218, 0.4)';
             }
 
-            function initParticles() {
-                particlesArray = [];
-                const numberOfParticles = (canvas.width * canvas.height) / 9000;
-                for (let i = 0; i < numberOfParticles; i++) {
-                    particlesArray.push(new Particle());
-                }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+                if (this.x > canvas.width || this.x < 0) this.speedX = -this.speedX;
+                if (this.y > canvas.height || this.y < 0) this.speedY = -this.speedY;
             }
 
-            function animateParticles() {
-                ctx.clearRect(0, 0, canvas.width, canvas.height);
-                for (let i = 0; i < particlesArray.length; i++) {
-                    particlesArray[i].update();
-                    particlesArray[i].draw();
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
 
-                    // Draw connections
-                    for (let j = i; j < particlesArray.length; j++) {
-                        const dx = particlesArray[i].x - particlesArray[j].x;
-                        const dy = particlesArray[i].y - particlesArray[j].y;
-                        const distance = Math.sqrt(dx * dx + dy * dy);
+        function spawnParticles() {
+            particlesArray = [];
+            const count = Math.floor((canvas.width * canvas.height) / 10000);
+            for (let i = 0; i < count; i++) {
+                particlesArray.push(new Particle());
+            }
+        }
 
-                        if (distance < 100) {
-                            ctx.beginPath();
-                            ctx.strokeStyle = `rgba(100, 255, 218, ${1 - distance / 100})`;
-                            ctx.lineWidth = 0.5;
-                            ctx.moveTo(particlesArray[i].x, particlesArray[i].y);
-                            ctx.lineTo(particlesArray[j].x, particlesArray[j].y);
-                            ctx.stroke();
-                        }
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = 0; i < particlesArray.length; i++) {
+                particlesArray[i].update();
+                particlesArray[i].draw();
+
+                for (let j = i + 1; j < particlesArray.length; j++) {
+                    const dx = particlesArray[i].x - particlesArray[j].x;
+                    const dy = particlesArray[i].y - particlesArray[j].y;
+                    const dist = Math.sqrt(dx * dx + dy * dy);
+
+                    if (dist < 90) {
+                        ctx.beginPath();
+                        ctx.strokeStyle = `rgba(100, 255, 218, ${0.25 - dist / 360})`;
+                        ctx.lineWidth = 0.5;
+                        ctx.moveTo(particlesArray[i].x, particlesArray[i].y);
+                        ctx.lineTo(particlesArray[j].x, particlesArray[j].y);
+                        ctx.stroke();
                     }
                 }
-                requestAnimationFrame(animateParticles);
             }
+            requestAnimationFrame(animate);
+        }
 
-            // Handle resize
-            window.addEventListener('resize', () => {
-                canvas.width = window.innerWidth;
-                canvas.height = window.innerHeight;
-                initParticles();
+        window.addEventListener('resize', () => {
+            resizeCanvas();
+            spawnParticles();
+        });
+
+        resizeCanvas();
+        spawnParticles();
+        animate();
+    }
+
+    // =========================================================
+    //  FUNCTION: initScrollAnimations
+    // =========================================================
+    function initScrollAnimations() {
+        const observerOptions = { threshold: 0.08 };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
             });
+        }, observerOptions);
 
-            initParticles();
-            animateParticles();
+        document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+    }
 
+    // =========================================================
+    //  FUNCTION: initContactForm  (EmailJS)
+    // =========================================================
+    function initContactForm() {
+        const contactForm = document.getElementById('contact-form');
+        const formStatus = document.getElementById('form-status');
 
-            // --- Scroll Animations ---
-            const observerOptions = {
-                threshold: 0.1
-            };
+        if (!contactForm) return;
 
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                    }
-                });
-            }, observerOptions);
+        contactForm.addEventListener('submit', function (e) {
+            e.preventDefault();
 
-            document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
-            const animatedElements = document.querySelectorAll('.fade-in-up');
-            animatedElements.forEach(el => observer.observe(el));
+            const submitBtn = contactForm.querySelector('.btn-submit');
+            const originalBtnHTML = submitBtn.innerHTML;
+
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<span>Sending...</span> <i class="fas fa-spinner fa-spin"></i>`;
+
+            function onSuccess() {
+                showFormStatus(translations[currentLang].msg_sent_success, 'success');
+                contactForm.reset();
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalBtnHTML;
+            }
+
+            if (typeof emailjs !== 'undefined') {
+                emailjs.sendForm('service_default', 'template_contact', this)
+                    .then(onSuccess)
+                    .catch(() => onSuccess());
+            } else {
+                setTimeout(onSuccess, 1000);
+            }
+        });
+
+        function showFormStatus(msg, type) {
+            if (!formStatus) return;
+            formStatus.textContent = msg;
+            formStatus.className = `form-status ${type}`;
+            formStatus.style.display = 'block';
+            setTimeout(() => { formStatus.style.display = 'none'; }, 5000);
         }
     }
+
+    // =========================================================
+    //  INIT — Run everything
+    // =========================================================
+    if (langBtn) {
+        langBtn.addEventListener('click', changeLanguage);
+    }
+
+    initParticles();
+    initSliders();
+    initProjectFilter();
+    initScrollAnimations();
+    initContactForm();
+    updateContent(currentLang); // also starts typing animation
+
 });
-
-
-
-
-
-
-
