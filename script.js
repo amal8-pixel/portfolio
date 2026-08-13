@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
             hero_greeting: "Hello, I am",
             hero_name: "Amal Alzahrani",
             hero_title: "Technology, Projects & Digital Solutions",
-            hero_desc: "I transform ideas into digital products through project management, technology, design, and innovative solutions.",
+            hero_desc: "I combine application development, project management, and modern technologies to transform ideas into innovative digital solutions and impactful user experiences.",
             hero_btn_projects: "View Portfolio",
             hero_btn_cv: "Download CV",
             hero_btn_contact: "Contact Me",
@@ -187,7 +187,7 @@ document.addEventListener('DOMContentLoaded', () => {
             hero_greeting: "مرحباً، أنا",
             hero_name: "أمل الزهراني",
             hero_title: "التقنية، المشاريع والحلول الرقمية",
-            hero_desc: "أقوم بتحويل الأفكار إلى منتجات رقمية من خلال إدارة المشاريع، التقنية، التصميم، والحلول المبتكرة.",
+            hero_desc: "أجمع بين تطوير التطبيقات، إدارة المشاريع، والتقنيات الحديثة لتحويل الأفكار إلى حلول رقمية مبتكرة وتجارب مستخدم مؤثرة.",
             hero_btn_projects: "معرض الأعمال",
             hero_btn_cv: "تحميل السيرة الذاتية",
             hero_btn_contact: "تواصل معي",
@@ -353,18 +353,14 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- Typing Animation Phrases ---
     const phrases = {
         en: [
-            "Project Manager",
-            "Digital Solutions Specialist",
-            "Mobile App Developer",
-            "UI/UX Designer",
-            "Data Analyst"
+            "Mobile Applications Developer",
+            "AI Enthusiast",
+            "Technical Project Management"
         ],
         ar: [
-            "مديرة مشاريع",
-            "أخصائية حلول رقمية",
-            "مطورة تطبيقات",
-            "مصممة واجهات وتجربة مستخدم",
-            "محللة بيانات"
+            "مطوِّرة تطبيقات الجوال",
+            "مهتمة بالذكاء الاصطناعي",
+            "إدارة المشاريع التقنية"
         ]
     };
 
@@ -577,7 +573,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 this.size = Math.random() * 2 + 0.5;
                 this.speedX = (Math.random() * 0.8) - 0.4;
                 this.speedY = (Math.random() * 0.8) - 0.4;
-                this.color = 'rgba(100, 255, 218, 0.4)';
+                this.color = `hsla(${Math.random() > 0.5 ? 260 : 195}, 80%, 75%, 0.35)`;
             }
 
             update() {
