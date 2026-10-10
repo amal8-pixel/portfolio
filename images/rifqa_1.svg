@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1200" viewBox="0 0 600 1200" role="img" aria-label="Rifqa app screenshot placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1437"/>
+      <stop offset="1" stop-color="#060a1c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#027dfd"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="1200" fill="url(#bg)"/>
+  <circle cx="470" cy="180" r="160" fill="#027dfd" opacity="0.12"/>
+  <circle cx="120" cy="1040" r="180" fill="#22d3ee" opacity="0.10"/>
+  <rect x="220" y="470" width="160" height="160" rx="40" fill="none" stroke="url(#accent)" stroke-width="8"/>
+  <path d="M300 540 L360 600 L300 660 L240 600 Z" fill="url(#accent)" opacity="0.85"/>
+  <text x="300" y="760" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="700" fill="#e8f0ff" text-anchor="middle">Rifqa · رِفقة</text>
+  <text x="300" y="812" font-family="IBM Plex Sans Arabic, Arial, sans-serif" font-size="28" fill="#8fa3c9" text-anchor="middle">Add a real app screenshot here</text>
+  <text x="300" y="856" font-family="Inter, Arial, sans-serif" font-size="22" fill="#5b6b91" text-anchor="middle">images/rifqa_1.png</text>
+</svg>
