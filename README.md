@@ -1,58 +1,32 @@
-# Amal Alzahrani — Portfolio (Lumen · أبعد من الكود)
+# Amal Alzahrani — Portfolio
 
-A bilingual, static portfolio. Arabic is the default language and the source of truth;
-English pages are generated from it. Plain HTML, CSS and JavaScript — no framework and no
-npm dependencies.
+A bilingual, single-page static portfolio: Arabic at `/` (RTL) and English at `/en/` (LTR).
+Plain HTML, CSS and JavaScript — no framework and no npm dependencies.
 
 ## Preview locally
 
 ```sh
-npm run build      # or: node scripts/build.mjs
+npm run build      # or: node scripts/make.mjs
 npm run serve      # or: python3 -m http.server 8080
 ```
 
 Open <http://localhost:8080/> (Arabic) or <http://localhost:8080/en/> (English).
-A local server is needed because the scripts are ES modules (opening the file directly won't run them).
+A local server is needed because the script is an ES module.
 
-## How the site is built
+## Where things live
 
-`node scripts/build.mjs` (Node 20+) does everything, in this order:
+| Path | What it is |
+| --- | --- |
+| `scripts/make.mjs` | **The source of all text.** Every string is an `[ar, en]` pair; it writes `index.html` and `en/index.html`. Edit text here, not in the generated HTML. |
+| `css/sheets.css` | All styles. Logical properties (`inline-start`/`end`) mirror the layout for RTL. |
+| `js/sheets.js` | Scroll reveal, timeline, card hover, the statement orbit, copy-email chip. Respects `prefers-reduced-motion`. |
+| `fonts/` | Self-hosted woff2 files and `fonts.css` (no requests to Google at runtime). `get-fonts.mjs` re-downloads them. |
+| `images/projects/` | Project screenshots. `images/og/` holds the share images. |
+| `sitemap.xml`, `robots.txt` | Two URLs: `/` and `/en/`. |
+| `404.html` | Bilingual not-found page (generated; uses absolute `/portfolio/` paths because Pages serves it at any address). |
+| `about/`, `work/`, `en/about/`, `en/work/` | Generated redirects from the old addresses to `#story` or the project's card (`#p-<project>`). |
 
-1. **Case studies.** Renders the five project pages `work/<slug>/index.html` and their English
-   dictionaries `i18n/en/<slug>.json` from `content/work/<slug>.mjs`, through one template
-   (`scripts/case-studies.mjs`). This keeps all five identical in structure and weight.
-   **Edit case-study text in `content/work/*.mjs`, not in the generated HTML.**
-2. **Partials.** Expands `<!-- @include partials/x.html --> … <!-- @end -->` blocks
-   (header, contact, the five-project list) in every Arabic page.
-3. **SEO.** Writes canonical, `hreflang`, Open Graph and Twitter tags between
-   `<!-- seo:start -->` and `<!-- seo:end -->`.
-4. **English pages.** Writes `/en/…` from the Arabic HTML: text marked `data-i18n="key"` and
-   attributes marked `data-i18n-attr="attr:key"` are replaced from `i18n/en/common.json` plus
-   `i18n/en/<page>.json`. Asset paths and the language switch are rewritten.
-5. **`sitemap.xml` and `robots.txt`.**
+## Publishing
 
-The build **fails** if an English key is missing or Arabic text is left in an English page.
-Commit the generated files too (`en/`, `work/*/index.html`, `sitemap.xml`): the host serves
-them as static files.
-
-## Where things are
-
-| Path | What |
-|---|---|
-| `index.html`, `work/index.html`, `about/index.html` | Arabic source pages |
-| `content/work/*.mjs` | Case-study text, Arabic and English side by side |
-| `i18n/en/*.json` | English text for the hand-written pages and shared labels |
-| `partials/` | Header, contact/footer, five-project list |
-| `css/lumen.css` | All styles (tokens, layout, components, responsive) |
-| `js/` | `lumen.js` (hero light), `work.js` (Project Lens), `skills-map.js` + `skills-data.js` (Skills Map), `ui.js` (dialog, tabs, timeline, copy) |
-| `images/projects/` | Optimised WebP screenshots |
-| `images/og/amal-lumen.jpg` | Social preview image (1200×630) |
-
-To add a skill or link one to new evidence, edit `js/skills-data.js`. Every skill must point
-to real evidence; skills without project evidence use the `exploring` level.
-
-## Settings to check before publishing
-
-- `SITE.baseUrl` in `scripts/build.mjs` is `https://amal8-pixel.github.io/portfolio/`.
-  Change it if the site is published elsewhere, then rebuild.
-- Fonts load from Google Fonts.
+GitHub Pages serves the repository root of `main`. After editing `scripts/make.mjs`, run the build
+and commit the regenerated `index.html` and `en/index.html` together with the source change.
