@@ -1,0 +1,11 @@
+{
+  "name": "amal-portfolio",
+  "private": true,
+  "description": "Amal Alzahrani — bilingual static portfolio (Lumen). No dependencies.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "python3 -m http.server 8080"
+  },
+  "engines": { "node": ">=20" }
+}

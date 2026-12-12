@@ -127,7 +127,8 @@ export function initWork() {
         note.textContent = row.dataset.note;
         lensStage.appendChild(note);
       }
-      lensTitle.textContent = `${titleOf(row)} — ${row.querySelector('.work-row__meta').textContent.replace(/\s+/g, ' ').trim()}`;
+      const meta = [...row.querySelector('.work-row__meta').children].map((c) => c.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean).join(' · ');
+      lensTitle.textContent = `${titleOf(row)} — ${meta}`;
       lensEl.classList.add('has-project');
       lensCycler.start();
     },
