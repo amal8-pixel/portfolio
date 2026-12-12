@@ -4,7 +4,6 @@
   "page.label": "About",
   "page.title": "Two Years of Exploration.",
   "page.lede": "Since graduating in November 2024 I have been trying out different technical fields: building apps and web experiences, taking part in a hackathon, organizing in a tech community, and learning AI, service management and project management. This is the story as it happened.",
-
   "story.label": "The story",
   "story.title": "From graduation to now.",
   "story.c1.mark": "Before graduation",
@@ -26,7 +25,6 @@
   "story.c5.title": "What I am learning, and where next.",
   "story.c5.p1": "I am taking the Applied Project Management course and working with a team on documenting the <a class=\"link\" href=\"#pm\">Miqdam</a> project. At the same time I am learning AI engineering, IT service management, Python and SQL.",
   "story.c5.p2": "I am looking for a role where I can contribute from what I have tried — building products, solving problems, organizing — and keep learning on the job.",
-
   "tl.label": "Timeline",
   "tl.title": "The milestones, each in its own lane.",
   "tl.lede": "Professional experience, projects, community, project management and education — kept clearly apart. Choose a lane to highlight its milestones.",
@@ -66,7 +64,6 @@
   "tl.i.labor.t": "Labor Market Simulation Initiative",
   "tl.i.labor": "Initiative Supervisor",
   "tl.i.courses.t": "Three courses",
-
   "xp.label": "Professional experience",
   "xp.title": "Two internships in HR and administration.",
   "xp.lede": "Administrative experience inside two organizations, one semester each. It is not technical work, and I present it as it is.",
@@ -83,7 +80,6 @@
   "xp.b.2": "Coordinating training programs.",
   "xp.b.3": "Taking part in regular performance evaluations.",
   "xp.b.4": "Organizing workshops and meetings.",
-
   "comm.label": "Community &amp; leadership",
   "comm.title": "What I give outside of work.",
   "comm.lede": "Volunteer and leadership roles in tech communities, separate from professional experience.",
@@ -96,7 +92,6 @@
   "comm.r3.when": "Since late September 2026",
   "comm.r3.name": "Marketing &amp; Media Committee Leader",
   "comm.r3.p": "Through this role I organized and managed the Hash Arena competition.",
-
   "arena.kicker": "Remote competition · organizing &amp; management",
   "arena.name": "Hash Arena",
   "arena.role": "I organized and managed it through my role as leader of the Marketing &amp; Media Committee.",
@@ -112,7 +107,6 @@
   "arena.teamsAria": "Eight registrations consolidated into four active teams",
   "arena.teams": "8 registrations → 4 active teams",
   "arena.p2": "Eight registrations came in, and were later consolidated into four active teams.",
-
   "labor.kicker": "Initiative · Initiative Supervisor",
   "labor.name": "Labor Market Simulation Initiative",
   "labor.role": "I supervised the initiative, in which ten teams developed their own ideas.",
@@ -123,7 +117,6 @@
   "labor.r4": "Supervising the teams.",
   "labor.r5": "Supporting the teams through the final presentations.",
   "labor.p": "Companies took part in the final presentation and looked at the promising projects for possible selection.",
-
   "pm.label": "Project management experience",
   "pm.title": "A project managed on paper first.",
   "pm.status": "In progress · not launched",
@@ -149,7 +142,6 @@
   "pm.d9": "Quality management",
   "pm.d10": "Scope and change management",
   "pm.note": "Miqdam is a course project in its planning and documentation phase. The app has not been developed or launched, and no AI has been implemented in it.",
-
   "ex.label": "Exploring",
   "ex.title": "What I am learning now.",
   "ex.lede": "Four learning tracks. Every topic has a clear status: demonstrated through a project, currently learning, or an area of exploration. These are learning tracks, not certifications.",
@@ -182,7 +174,6 @@
   "ex.pm.4": "Scope management",
   "ex.pm.5": "Schedule and risk management",
   "ex.pm.ev": "In <a class=\"link\" href=\"#pm\">Miqdam</a> — documentation within a course project.",
-
   "edu.label": "Education",
   "edu.title": "The foundation.",
   "edu.when": "November 2024",
@@ -190,5 +181,6 @@
   "edu.uni": "University of Al-Baha",
   "edu.gpa": "GPA 3.63 out of 4.00",
   "edu.honors": "Second Class Honors",
-  "edu.coursesLabel": "Courses"
+  "edu.coursesLabel": "Courses",
+  "xp.b.org": "Distinctive Marks Center"
 }

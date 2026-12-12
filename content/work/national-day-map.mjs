@@ -14,7 +14,7 @@ export default {
     'خريطة تفاعلية لمناطق المملكة الثلاث عشرة: تختار منطقة، فتنتقل إلى صفحتها ومحتواها الثقافي.',
     'An interactive map of Saudi Arabia’s 13 regions: choose a region and move into its page and cultural content.',
   ],
-  authorship: ['مشروع ثنائي', 'Two-person project'],
+  authorship: ['مشروع ثنائي تعاوني', 'Collaborative two-person project'],
   context: ['اليوم الوطني', 'Saudi National Day'],
   platform: ['تجربة ويب', 'Web experience'],
   links: [
@@ -32,8 +32,8 @@ export default {
       'Each of Saudi Arabia’s 13 regions has its own cultural character, but people often meet it through scattered pieces of information. Saudi National Day calls for an engaging way to bring that variety together in one experience.'],
   ],
   contextBody: [
-    ['عملنا على الخريطة كفريق من شخصين بمناسبة اليوم الوطني، والموقع منشور على رابط عام.',
-      'We made the map as a two-person team for Saudi National Day, and the site is published at a public link.'],
+    ['الخريطة مشروع تعاوني بين شخصين بمناسبة اليوم الوطني، والموقع منشور على رابط عام.',
+      'The map is a collaborative two-person project for Saudi National Day, and the site is published at a public link.'],
     ['تعرض هذه الصفحة ما يظهر في الموقع المنشور. لا أصف هنا التقنيات المستخدمة في بنائه.',
       'This page describes what is visible on the published site. It does not describe the technology used to build it.'],
   ],

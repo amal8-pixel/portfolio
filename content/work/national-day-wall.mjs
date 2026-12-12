@@ -32,10 +32,10 @@ export default {
       'On an occasion like Saudi National Day, community members want to share how they feel, but messages usually scatter across chats and personal accounts instead of coming together in one place everyone can see.'],
   ],
   contextBody: [
-    ['بنيتُ الجدار بمفردي لنادي هاش بمناسبة اليوم الوطني، تحت عنوان «أصوات أعضاء نادي هاش للوطن». الجدار منشور على رابط عام.',
-      'I built the wall on my own for Hash Club for Saudi National Day, under the title “Hash Club members’ voices for the nation”. The wall is published at a public link.'],
-    ['تعرض هذه الصفحة ما يظهر في الجدار المنشور. لا أصف هنا التقنيات المستخدمة في بنائه.',
-      'This page describes what is visible on the published wall. It does not describe the technology used to build it.'],
+    ['بنيتُ الجدار بمفردي لنادي هاش بمناسبة اليوم الوطني، تحت عنوان «أصوات أعضاء نادي هاش للوطن»، وطوّرته بمساعدة الذكاء الاصطناعي. الجدار منشور على رابط عام.',
+      'I built the wall on my own for Hash Club for Saudi National Day, under the title “Hash Club members’ voices for the nation”, and developed it with AI assistance. The wall is published at a public link.'],
+    ['تعرض هذه الصفحة ما يظهر في الجدار المنشور، ولا تحدد الأدوات أو التقنيات المستخدمة في بنائه.',
+      'This page describes what is visible on the published wall, and does not specify the tools or technology used to build it.'],
   ],
   idea: [
     ['جدار مشاركة بسيط: يكتب العضو اسمه ورسالة قصيرة، فتظهر رسالته بطاقةً بين رسائل الآخرين، ويمكن لأي زائر أن يعجب بها أو يشاركها.',
@@ -43,8 +43,8 @@ export default {
   ],
 
   mine: [
-    ['عملت على الجدار كاملًا بمفردي، من الفكرة حتى النشر.',
-      'I did the wall entirely on my own, from the idea to publishing it.'],
+    ['عملت على الجدار كاملًا بمفردي، من الفكرة حتى النشر، مستعينةً بالذكاء الاصطناعي في تطويره.',
+      'I did the wall entirely on my own, from the idea to publishing it, using AI assistance in its development.'],
   ],
   team: null,
   processIntro: [
@@ -66,10 +66,10 @@ export default {
   impl: [
     ['الجدار تجربة ويب منشورة. يظهر فيه نموذج للمشاركة بالاسم ورسالة حتى 160 حرفًا، وشبكة من بطاقات الرسائل، ولكل بطاقة عدّاد إعجاب وزر مشاركة.',
       'The wall is a published web experience. It shows a participation form with a name and a message of up to 160 characters, a grid of message cards, and a like counter and share button on each card.'],
-    ['التقنيات المستخدمة وطريقة حفظ الرسائل غير موصوفة في هذه الصفحة.',
-      'The technology used and how messages are stored are not described on this page.'],
+    ['طُوّر الجدار بمساعدة الذكاء الاصطناعي. الأدوات والتقنيات المستخدمة وطريقة حفظ الرسائل غير محددة في هذه الصفحة.',
+      'The wall was developed with AI assistance. The tools, technology and how messages are stored are not specified on this page.'],
   ],
-  stack: [['غير موصوفة', 'Not described']],
+  stack: [['بمساعدة الذكاء الاصطناعي', 'AI-assisted'], ['الأدوات غير محددة', 'Tools not specified']],
   features: [
     { f: ['نموذج مشاركة: الاسم ورسالة حتى 160 حرفًا', 'Participation form: name and a message of up to 160 characters'], st: 'seen' },
     { f: ['شبكة بطاقات الرسائل', 'Grid of message cards'], st: 'seen' },

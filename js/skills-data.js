@@ -43,13 +43,11 @@ export const EVIDENCE = {
   map: { group: 'project', team: true, href: 'work/national-day-map/', label: { ar: 'خريطة اليوم الوطني', en: 'National Day Map' } },
 
   cvassist: { group: 'archive', href: GH + 'cv-assistant', external: true, label: { ar: 'مساعد السيرة الذاتية (أداة قائمة على القواعد)', en: 'CV assistant (rule-based tool)' } },
-  salonn: { group: 'archive', href: GH + 'salonn', external: true, label: { ar: 'نموذج أولي لحجز صالون', en: 'Salon booking prototype' } },
-  rtlskill: { group: 'archive', href: GH + 'Skilss/blob/master/skills/rtl-arabic-ui/SKILL.md', external: true, label: { ar: 'تعليمات واجهات RTL لأداة برمجة بالذكاء الاصطناعي', en: 'RTL UI instructions for an AI coding tool' } },
   bank: { group: 'archive', href: GH + 'bank-management-system', external: true, label: { ar: 'تمرين Python: البرمجة كائنية التوجه', en: 'Python exercise: object-oriented programming' } },
   userprofile: { group: 'archive', href: GH + 'user-profile-manager', external: true, label: { ar: 'تمرين Python: سطر الأوامر والملفات', en: 'Python exercise: CLI & file handling' } },
 
   eduadmin: { group: 'experience', href: 'about/#experience', label: { ar: 'تدريب: إدارة التعليم (2023)', en: 'Internship: Education Administration (2023)' } },
-  dmc: { group: 'experience', href: 'about/#experience', label: { ar: 'تدريب: Distinctive Marks Center (2024)', en: 'Internship: Distinctive Marks Center (2024)' } },
+  dmc: { group: 'experience', href: 'about/#experience', label: { ar: 'تدريب: مركز العلامات المميزة (2024)', en: 'Internship: Distinctive Marks Center (2024)' } },
 
   ambassador: { group: 'community', href: 'about/#community', label: { ar: 'سفيرة هاش بلس', en: 'Hash Plus Ambassador' } },
   hashclub: { group: 'community', href: 'about/#community', label: { ar: 'عضوية نادي هاش', en: 'Hash Club membership' } },
@@ -65,7 +63,7 @@ export const EVIDENCE = {
 
 const N = {
   aiConcept: { ar: 'على مستوى الفكرة والنموذج الأولي فقط؛ وظائف الذكاء الاصطناعي المقترحة في جسر لم تُنفَّذ.', en: 'At concept and prototype level only; Jisr’s proposed AI functions were not implemented.' },
-  aiTools: { ar: 'نماذج صغيرة بُنيت بمساعدة أدوات ذكاء اصطناعي، وملف تعليمات لأداة برمجة.', en: 'Small prototypes built with the help of AI tools, plus an instruction file for an AI coding tool.' },
+  aiTools: { ar: 'طُوّر جدار اليوم الوطني بمساعدة الذكاء الاصطناعي، دون تحديد الأدوات هنا.', en: 'The National Day Wall was developed with AI assistance; the tools are not specified here.' },
   rest: { ar: 'استهلاك واجهات خارجية لمواقيت الصلاة والطقس.', en: 'Consuming external APIs for prayer times and weather.' },
   python: { ar: 'دورة وتمارين وأداة صغيرة — ما زلت أتعلّمها.', en: 'A course, exercises and a small tool — still learning.' },
   research: { ar: 'محادثات استكشافية بعينة صغيرة لا تُعمَّم.', en: 'Exploratory conversations with a small sample that can’t be generalized.' },
@@ -77,7 +75,7 @@ const N = {
 export const SKILLS = [
   // Software development
   { id: 'flutter', domain: 'soft', level: 'built', label: { ar: 'Flutter و Dart', en: 'Flutter & Dart' }, evidence: ['healthy', 'hashplus', 'rifqa'] },
-  { id: 'rtl', domain: 'soft', level: 'built', label: { ar: 'واجهات عربية RTL', en: 'Arabic RTL interfaces' }, evidence: ['healthy', 'hashplus', 'rifqa', 'rtlskill'] },
+  { id: 'rtl', domain: 'soft', level: 'built', label: { ar: 'واجهات عربية RTL', en: 'Arabic RTL interfaces' }, evidence: ['healthy', 'hashplus', 'rifqa'] },
   { id: 'firestore', domain: 'soft', level: 'built', label: { ar: 'Firebase Firestore', en: 'Firebase Firestore' }, evidence: ['rifqa'] },
   { id: 'rest', domain: 'soft', level: 'built', label: { ar: 'REST APIs', en: 'REST APIs' }, evidence: ['rifqa'], note: N.rest },
   { id: 'cubit', domain: 'soft', level: 'built', label: { ar: 'إدارة الحالة (Cubit)', en: 'State management (Cubit)' }, evidence: ['rifqa'] },
@@ -88,7 +86,7 @@ export const SKILLS = [
   { id: 'backend', domain: 'soft', level: 'exploring', label: { ar: 'تطوير الـ Backend', en: 'Backend development' }, evidence: [] },
   // AI
   { id: 'aiconcept', domain: 'ai', level: 'built', label: { ar: 'مفاهيم تطبيقات الذكاء الاصطناعي', en: 'AI application concepts' }, evidence: ['jisr'], note: N.aiConcept },
-  { id: 'aitools', domain: 'ai', level: 'built', label: { ar: 'البناء بأدوات الذكاء الاصطناعي', en: 'Building with AI tools' }, evidence: ['salonn', 'rtlskill'], note: N.aiTools },
+  { id: 'aitools', domain: 'ai', level: 'built', label: { ar: 'البناء بأدوات الذكاء الاصطناعي', en: 'Building with AI tools' }, evidence: ['wall'], note: N.aiTools },
   { id: 'llm', domain: 'ai', level: 'exploring', label: { ar: 'النماذج اللغوية الكبيرة', en: 'Large language models' }, evidence: ['cai'] },
   { id: 'aiint', domain: 'ai', level: 'exploring', label: { ar: 'دمج النماذج في المنتجات', en: 'Integrating models into products' }, evidence: [] },
   // IT & ITSM
