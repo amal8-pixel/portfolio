@@ -67,7 +67,7 @@
   "x.lim.63": "Prayer times and weather are for Makkah only.",
   "x.lim.64": "Notifications and the meeting point use fixed content, and trip tasks are not saved to the database.",
   "x.out.65": "A fully structured Flutter app, launched at the camp, that saves its data to a cloud database and pulls live data from two external services. The code is published on GitHub.",
-  "x.learn.66": "In Rifqa I connected an app to a cloud database and to external services, and separated state from the interface with Cubit. I also learned to build in clear stages, and to be explicit about the difference between a working feature and a placeholder screen.",
+  "x.learn.66": "In Rifqa I learned to build an app with Flutter, connect it to a Firebase Firestore database, manage its state with Cubit, and work with external APIs: the Aladhan API for prayer times and the Open-Meteo API for weather.",
   "x.gal.alt.67": "Welcome screen: welcome to Rifqa",
   "x.gal.68": "Welcome",
   "x.gal.alt.69": "Sign-in with a phone number",
@@ -85,5 +85,5 @@
   "x.idea.81": "One app for the trip: a home screen showing the current trip, the weather and the next prayer, leading to the trip tools — my trips, pilgrims, meeting point, trip tasks and notifications.",
   "x.idea.82": "The idea is that the most important information shows first, and every tool is one tap away.",
   "cs.pg.prev": "National Day Wall",
-  "cs.pg.next": "Hash Plus"
+  "cs.pg.next": "Healthy Home"
 }

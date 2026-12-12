@@ -18,12 +18,12 @@ A local server is needed because the scripts are ES modules (opening the file di
 
 `node scripts/build.mjs` (Node 20+) does everything, in this order:
 
-1. **Case studies.** Renders the six project pages `work/<slug>/index.html` and their English
+1. **Case studies.** Renders the five project pages `work/<slug>/index.html` and their English
    dictionaries `i18n/en/<slug>.json` from `content/work/<slug>.mjs`, through one template
-   (`scripts/case-studies.mjs`). This keeps all six identical in structure and weight.
+   (`scripts/case-studies.mjs`). This keeps all five identical in structure and weight.
    **Edit case-study text in `content/work/*.mjs`, not in the generated HTML.**
 2. **Partials.** Expands `<!-- @include partials/x.html --> … <!-- @end -->` blocks
-   (header, contact, the six-project list) in every Arabic page.
+   (header, contact, the five-project list) in every Arabic page.
 3. **SEO.** Writes canonical, `hreflang`, Open Graph and Twitter tags between
    `<!-- seo:start -->` and `<!-- seo:end -->`.
 4. **English pages.** Writes `/en/…` from the Arabic HTML: text marked `data-i18n="key"` and
@@ -42,7 +42,7 @@ them as static files.
 | `index.html`, `work/index.html`, `about/index.html` | Arabic source pages |
 | `content/work/*.mjs` | Case-study text, Arabic and English side by side |
 | `i18n/en/*.json` | English text for the hand-written pages and shared labels |
-| `partials/` | Header, contact/footer, six-project list |
+| `partials/` | Header, contact/footer, five-project list |
 | `css/lumen.css` | All styles (tokens, layout, components, responsive) |
 | `js/` | `lumen.js` (hero light), `work.js` (Project Lens), `skills-map.js` + `skills-data.js` (Skills Map), `ui.js` (dialog, tabs, timeline, copy) |
 | `images/projects/` | Optimised WebP screenshots |

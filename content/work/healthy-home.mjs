@@ -88,8 +88,8 @@ export default {
       'A Flutter app complete within its scope, launched and published on GitHub: browsing, details and add-to-cart in an Arabic interface.'],
   ],
   learning: [
-    ['تعلّمت أساسيات بناء الواجهات في Flutter، وتنظيم البيانات في نماذج، والتنقّل بين الشاشات، وضبط الاتجاه العربي. وتعلّمت أيضًا ألا أقدّم عنصرًا ظاهرًا في الواجهة كميزة مكتملة قبل أن يعمل فعلًا.',
-      'I learned the fundamentals of building interfaces in Flutter, structuring data into models, moving between screens and getting Arabic direction right. I also learned not to present a visible element as a finished feature until it actually works.'],
+    ['تعلّمت في Healthy Home بناء واجهات Flutter، وتنظيم بيانات المنتجات وعرضها، وتصميم تفاعل إضافة المنتج إلى السلة كمحاكاة تعرض رسالة تأكيد، دون بناء سلة مكتملة.',
+      'In Healthy Home I learned to build Flutter interfaces, structure and display product data, and design the add-to-cart interaction as a simulation that shows a confirmation message, without building a complete cart.'],
   ],
 
   gallery: {

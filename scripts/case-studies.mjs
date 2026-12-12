@@ -1,5 +1,5 @@
 /**
- * Case-study pages — one template for all six projects.
+ * Case-study pages — one template for all five projects.
  *
  * Each project's bilingual text lives in content/work/<slug>.mjs.
  * This module renders the Arabic source page work/<slug>/index.html
@@ -16,7 +16,7 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 // Pager order: alphabetical by English title. It is a reading loop, not a ranking.
-export const ORDER = ['hash-plus', 'healthy-home', 'jisr', 'national-day-map', 'national-day-wall', 'rifqa'];
+export const ORDER = ['healthy-home', 'jisr', 'national-day-map', 'national-day-wall', 'rifqa'];
 
 // Arabic text for shared labels; English lives in i18n/en/common.json under the same keys.
 const AR = {
@@ -121,7 +121,7 @@ function render(p, prev, next) {
   const steps = (list, hint) => `<ol class="steps">
             ${list.map((s) => `<li><div class="cs-sub">${T('h3', s.t, hint)}${s.d ? T('p', s.d, hint) : ''}</div></li>`).join('\n            ')}
           </ol>`;
-  let process = (p.processIntro ? paras(p.processIntro, 'proc') + '\n          ' : '') + steps(p.process, 'proc');
+  let process = (p.processIntro ? paras(p.processIntro, 'proc') + '\n          ' : '') + (p.process?.length ? steps(p.process, 'proc') : '');
   if (p.milestones) {
     process += `
           <div class="cs-sub">
@@ -134,7 +134,7 @@ function render(p, prev, next) {
   }
 
   /* design decisions */
-  const design = steps(p.design, 'des');
+  const design = (p.designIntro ? paras(p.designIntro, 'desi') + '\n          ' : '') + (p.design?.length ? steps(p.design, 'des') : '');
 
   /* implementation */
   const impl = `${paras(p.impl, 'impl')}
@@ -267,7 +267,7 @@ function coverVisual(p, img) {
   }
 }
 
-/* gallery band: one band height for all six (see .cs-gallery) */
+/* gallery band: one band height for all five (see .cs-gallery) */
 function galleryBand(p, img, T, C, key) {
   const g = p.gallery;
   const fig = (it, inner = '') => `<figure>${inner}${img(it, 'gal')}${it.cap ? T('figcaption', it.cap, 'gal') : ''}</figure>`;

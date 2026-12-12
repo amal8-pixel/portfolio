@@ -54,7 +54,7 @@
   "x.lim.50": "No speech recognition; the voice interaction is simulated, and recognition accuracy has not been tested.",
   "x.lim.51": "Not deployed or tested in a real medical setting. Real integration would require approvals and data protection.",
   "x.out.52": "We presented Jisr at Namkan AI Hackathon 2026: a documented concept, an interactive prototype anyone can try from the link, and a final presentation. In it we set out how success would be measured: through usability sessions with paramedics and ER staff.",
-  "x.learn.53": "I learned to start from people before technology, and to keep a clear line between what we propose and what we actually built. I also learned that working as a pair through every stage takes continuous discussion, not just dividing tasks.",
+  "x.learn.53": "In Jisr I learned to start by analysing the problem and understanding users’ needs before thinking about the solution, to define a clear scope for what we would build, and then to build a prototype that shows the idea — in collaboration with my teammate Wijdan at every stage.",
   "x.gal.alt.54": "The paramedic’s active-cases screen",
   "x.gal.55": "Paramedic · active cases",
   "x.gal.alt.56": "Case details: assessment and vital signs",

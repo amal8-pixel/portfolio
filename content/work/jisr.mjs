@@ -102,8 +102,8 @@ export default {
       'We presented Jisr at Namkan AI Hackathon 2026: a documented concept, an interactive prototype anyone can try from the link, and a final presentation. In it we set out how success would be measured: through usability sessions with paramedics and ER staff.'],
   ],
   learning: [
-    ['تعلّمت أن أبدأ من الناس قبل التقنية، وأن أفصل بوضوح بين ما نقترحه وما بنيناه فعلًا. وتعلّمت أن العمل الثنائي في كل المراحل يتطلب نقاشًا مستمرًا، لا تقسيمًا للمهام فقط.',
-      'I learned to start from people before technology, and to keep a clear line between what we propose and what we actually built. I also learned that working as a pair through every stage takes continuous discussion, not just dividing tasks.'],
+    ['تعلّمت في جسر أن أبدأ بتحليل المشكلة وفهم احتياجات المستخدمين قبل التفكير في الحل، وأن أحدّد نطاقًا واضحًا لما سنبنيه، ثم أبني نموذجًا أوليًا يوضّح الفكرة — بالتعاون مع زميلتي وجدان في كل مرحلة.',
+      'In Jisr I learned to start by analysing the problem and understanding users’ needs before thinking about the solution, to define a clear scope for what we would build, and then to build a prototype that shows the idea — in collaboration with my teammate Wijdan at every stage.'],
   ],
 
   gallery: {

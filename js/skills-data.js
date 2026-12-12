@@ -38,7 +38,6 @@ export const EVIDENCE = {
   jisr: { group: 'project', team: true, href: 'work/jisr/', label: { ar: 'جسر', en: 'Jisr' } },
   rifqa: { group: 'project', href: 'work/rifqa/', label: { ar: 'رِفقة', en: 'Rifqa' } },
   healthy: { group: 'project', href: 'work/healthy-home/', label: { ar: 'Healthy Home', en: 'Healthy Home' } },
-  hashplus: { group: 'project', href: 'work/hash-plus/', label: { ar: 'هاش بلس', en: 'Hash Plus' } },
   wall: { group: 'project', href: 'work/national-day-wall/', label: { ar: 'جدار اليوم الوطني', en: 'National Day Wall' } },
   map: { group: 'project', team: true, href: 'work/national-day-map/', label: { ar: 'خريطة اليوم الوطني', en: 'National Day Map' } },
 
@@ -74,12 +73,12 @@ const N = {
 
 export const SKILLS = [
   // Software development
-  { id: 'flutter', domain: 'soft', level: 'built', label: { ar: 'Flutter و Dart', en: 'Flutter & Dart' }, evidence: ['healthy', 'hashplus', 'rifqa'] },
-  { id: 'rtl', domain: 'soft', level: 'built', label: { ar: 'واجهات عربية RTL', en: 'Arabic RTL interfaces' }, evidence: ['healthy', 'hashplus', 'rifqa'] },
+  { id: 'flutter', domain: 'soft', level: 'built', label: { ar: 'Flutter و Dart', en: 'Flutter & Dart' }, evidence: ['healthy', 'rifqa'] },
+  { id: 'rtl', domain: 'soft', level: 'built', label: { ar: 'واجهات عربية RTL', en: 'Arabic RTL interfaces' }, evidence: ['healthy', 'rifqa'] },
   { id: 'firestore', domain: 'soft', level: 'built', label: { ar: 'Firebase Firestore', en: 'Firebase Firestore' }, evidence: ['rifqa'] },
   { id: 'rest', domain: 'soft', level: 'built', label: { ar: 'REST APIs', en: 'REST APIs' }, evidence: ['rifqa'], note: N.rest },
   { id: 'cubit', domain: 'soft', level: 'built', label: { ar: 'إدارة الحالة (Cubit)', en: 'State management (Cubit)' }, evidence: ['rifqa'] },
-  { id: 'git', domain: 'soft', level: 'built', label: { ar: 'Git و GitHub', en: 'Git & GitHub' }, evidence: ['rifqa', 'healthy', 'hashplus', 'cvassist'] },
+  { id: 'git', domain: 'soft', level: 'built', label: { ar: 'Git و GitHub', en: 'Git & GitHub' }, evidence: ['rifqa', 'healthy', 'cvassist'] },
   { id: 'streamlit', domain: 'soft', level: 'built', label: { ar: 'Streamlit', en: 'Streamlit' }, evidence: ['cvassist'] },
   { id: 'python', domain: 'soft', level: 'exploring', label: { ar: 'Python', en: 'Python' }, evidence: ['cpython', 'bank', 'userprofile', 'cvassist'], note: N.python },
   { id: 'sql', domain: 'soft', level: 'exploring', label: { ar: 'SQL', en: 'SQL' }, evidence: [] },

@@ -107,8 +107,8 @@ export default {
       'A fully structured Flutter app, launched at the camp, that saves its data to a cloud database and pulls live data from two external services. The code is published on GitHub.'],
   ],
   learning: [
-    ['في رِفقة ربطت التطبيق بقاعدة بيانات سحابية وبخدمات خارجية، وفصلت الحالة عن الواجهة بـ Cubit. وتعلّمت أن أبني على مراحل واضحة، وأن أكون صريحة في التمييز بين الميزة المنفّذة والواجهة المبدئية.',
-      'In Rifqa I connected an app to a cloud database and to external services, and separated state from the interface with Cubit. I also learned to build in clear stages, and to be explicit about the difference between a working feature and a placeholder screen.'],
+    ['تعلّمت في رِفقة بناء تطبيق بـ Flutter، وربطه بقاعدة بيانات Firebase Firestore، وإدارة حالته باستخدام Cubit، والتعامل مع واجهات API خارجية: Aladhan API لمواقيت الصلاة، وOpen-Meteo API للطقس.',
+      'In Rifqa I learned to build an app with Flutter, connect it to a Firebase Firestore database, manage its state with Cubit, and work with external APIs: the Aladhan API for prayer times and the Open-Meteo API for weather.'],
   ],
 
   gallery: {

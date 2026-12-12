@@ -48,21 +48,15 @@ export default {
   ],
   team: null,
   processIntro: [
-    ['هذه هي المراحل التي يتكوّن منها العمل كما يظهر في الجدار المنشور:',
-      'These are the parts the work consists of, as they appear on the published wall:'],
+    ['بدأت بتطوير جدار رقمي يتيح لأعضاء نادي هاش مشاركة رسائلهم بمناسبة اليوم الوطني.',
+      'I started by developing a digital wall that lets Hash Club members share their messages for Saudi National Day.'],
   ],
-  process: [
-    { t: ['الفكرة', 'The idea'], d: ['جدار يجمع رسائل الأعضاء في اليوم الوطني في مكان واحد.', 'A wall that brings members’ National Day messages together in one place.'] },
-    { t: ['تدفّق المشاركة', 'The participation flow'], d: ['نموذج قصير بالاسم والرسالة، ثم ظهور الرسالة على الجدار.', 'A short form with name and message, then the message appearing on the wall.'] },
-    { t: ['البطاقات والتفاعل', 'Cards and reactions'], d: ['بطاقة لكل رسالة، مع الإعجاب والمشاركة.', 'A card for every message, with likes and sharing.'] },
-    { t: ['النشر', 'Publishing'], d: ['نشر الجدار على رابط عام ليشارك فيه الأعضاء.', 'Publishing the wall at a public link for members to take part.'] },
+  process: [],
+  designIntro: [
+    ['ركزت على جعل المشاركة بسيطة وسريعة، لذلك اعتمدت نموذجًا يتيح كتابة الاسم والرسالة بحد أقصى 160 حرفًا. صممت عرض المشاركات كبطاقات مستقلة، مع إضافة الإعجاب والمشاركة لتشجيع التفاعل بين الأعضاء.',
+      'I focused on making participation simple and quick, so I used a form for writing a name and a message of up to 160 characters. I designed the posts as separate cards, and added likes and sharing to encourage interaction between members.'],
   ],
-  design: [
-    { t: ['رسالة قصيرة', 'A short message'], d: ['الرسالة محدودة بـ 160 حرفًا، فتبقى البطاقات متقاربة الطول وسهلة القراءة.', 'Messages are limited to 160 characters, so cards stay a similar length and easy to read.'] },
-    { t: ['البطاقة صوت العضو', 'The card is the member’s voice'], d: ['كل رسالة في بطاقة مستقلة تحمل اسم صاحبها.', 'Each message sits on its own card with its author’s name.'] },
-    { t: ['تفاعل خفيف', 'Light interaction'], d: ['عدّاد إعجاب وزر مشاركة في كل بطاقة، دون تعقيد.', 'A like counter and a share button on each card, nothing more complicated.'] },
-    { t: ['هوية فاتحة وهادئة', 'A light, calm look'], d: ['خلفية فاتحة بلون بنفسجي هادئ وشعار النادي، تترك المساحة للرسائل.', 'A light background with a soft violet and the club’s logo, leaving the space to the messages.'] },
-  ],
+  design: [],
   impl: [
     ['الجدار تجربة ويب منشورة. يظهر فيه نموذج للمشاركة بالاسم ورسالة حتى 160 حرفًا، وشبكة من بطاقات الرسائل، ولكل بطاقة عدّاد إعجاب وزر مشاركة.',
       'The wall is a published web experience. It shows a participation form with a name and a message of up to 160 characters, a grid of message cards, and a like counter and share button on each card.'],
@@ -86,8 +80,8 @@ export default {
       'A wall published at a public link, showing messages from Hash Club members, mine among them.'],
   ],
   learning: [
-    ['تعلّمت أن فكرة بسيطة ومحدّدة قد تكون أنسب لمناسبة مجتمعية من منتج كبير، وأن قيودًا صغيرة مثل طول الرسالة تشكّل التجربة كلها.',
-      'I learned that a simple, focused idea can suit a community occasion better than a large product, and that small constraints like message length shape the whole experience.'],
+    ['تعلّمت في جدار اليوم الوطني تطوير جدار تفاعلي بشكل فردي: إرسال الرسائل وعرضها، والإعجاب بها ومشاركتها، مع الاستعانة بالذكاء الاصطناعي في التطوير.',
+      'In the National Day Wall I learned to develop an interactive wall on my own: sending and displaying messages, liking and sharing them, with AI assistance in development.'],
   ],
 
   gallery: {

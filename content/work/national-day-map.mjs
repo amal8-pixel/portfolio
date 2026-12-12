@@ -88,8 +88,8 @@ export default {
       'A site published at a public link for exploring the 13 regions, with a page and a link for each.'],
   ],
   learning: [
-    ['تعلّمت كيف يمكن لبنية واضحة — خريطة، ثم منطقة، ثم معالم — أن تحمل محتوى كثيرًا دون أن يضيع الزائر، وكيف يتوزع العمل في فريق صغير على مشروع غني بالمحتوى.',
-      'I learned how a clear structure — map, then region, then landmarks — can carry a lot of content without losing visitors, and how a small team shares the work on a content-rich project.'],
+    ['تعلّمت في خريطة اليوم الوطني العمل ضمن فريق من شخصين على تطوير خريطة تفاعلية للمناطق الثلاث عشرة، بصفحة لكل منطقة ومحتوى ثقافي عنها.',
+      'In the National Day Map I learned to work as part of a two-person team on developing an interactive map of the 13 regions, with a page and cultural content for each region.'],
   ],
 
   gallery: {

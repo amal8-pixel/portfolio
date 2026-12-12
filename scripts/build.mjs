@@ -32,7 +32,6 @@ const PAGES = [
   { file: 'work/jisr/index.html', path: 'work/jisr/', id: 'jisr', nav: 'work' },
   { file: 'work/rifqa/index.html', path: 'work/rifqa/', id: 'rifqa', nav: 'work' },
   { file: 'work/healthy-home/index.html', path: 'work/healthy-home/', id: 'healthy-home', nav: 'work' },
-  { file: 'work/hash-plus/index.html', path: 'work/hash-plus/', id: 'hash-plus', nav: 'work' },
   { file: 'work/national-day-wall/index.html', path: 'work/national-day-wall/', id: 'national-day-wall', nav: 'work' },
   { file: 'work/national-day-map/index.html', path: 'work/national-day-map/', id: 'national-day-map', nav: 'work' },
 ];
@@ -180,7 +179,7 @@ function checkArabic(html, page) {
 }
 
 /* ---------- run ---------- */
-// 0. render the six case studies (Arabic source + English dictionary) from content/work/*.mjs
+// 0. render the five case studies (Arabic source + English dictionary) from content/work/*.mjs
 const cs = await buildCaseStudies(ROOT);
 console.log(`case studies: ${cs.length} rendered`);
 

@@ -40,7 +40,7 @@
   "x.lim.36": "There is no separate cart screen; the add button only shows a confirmation.",
   "x.lim.37": "Meal data is fixed inside the app, with no database, user accounts or payment.",
   "x.out.38": "A Flutter app complete within its scope, launched and published on GitHub: browsing, details and add-to-cart in an Arabic interface.",
-  "x.learn.39": "I learned the fundamentals of building interfaces in Flutter, structuring data into models, moving between screens and getting Arabic direction right. I also learned not to present a visible element as a finished feature until it actually works.",
+  "x.learn.39": "In Healthy Home I learned to build Flutter interfaces, structure and display product data, and design the add-to-cart interaction as a simulation that shows a confirmation message, without building a complete cart.",
   "x.gal.alt.40": "Welcome screen with the app logo and a start button",
   "x.gal.41": "Welcome",
   "x.gal.alt.42": "Home: the grid of healthy meals",
@@ -56,6 +56,6 @@
   "x.prob.52": "And many similar apps do not account for Arabic readers in direction, type and the order of elements.",
   "x.ctx.53": "I built Healthy Home on my own from scratch through launch, as a Flutter app with an Arabic interface. I focused on the fundamentals of building interfaces and moving between screens.",
   "x.idea.54": "A light app with three stops: a welcome screen, then a grid of healthy meals with photo, price and rating, then a details page for each meal with an add-to-cart button.",
-  "cs.pg.prev": "Hash Plus",
+  "cs.pg.prev": "Rifqa",
   "cs.pg.next": "Jisr"
 }

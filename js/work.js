@@ -1,5 +1,5 @@
 /**
- * Selected work — six equal projects.
+ * Selected work — five equal projects.
  * Sort (year / A–Z), filter (type, individual/team) by dimming — never removing — rows,
  * List ⇄ Contact sheet, and the Project Lens preview.
  * Equal treatment is enforced here too: every project cycles through its screens in the
